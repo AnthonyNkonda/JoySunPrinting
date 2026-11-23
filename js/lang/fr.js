@@ -1,0 +1,181 @@
+/**
+ * Dictionnaire Français de Joysun Printing
+ * Exposé sur window.I18N_FR
+ */
+window.I18N_FR = {
+  meta: {
+    siteTitle: "Joysun Printing — Imprimerie, Grand Format & Personnalisation à Yaoundé",
+    homeDescription: "Imprimerie à Yaoundé : impression documentaire, grand format, marquage textile DTF, broderie, stickers et objets publicitaires. Atelier répertoriant 14 équipements.",
+    servicesTitle: "Nos Services d'Impression & Personnalisation — Joysun Printing",
+    servicesDescription: "Catalogue des 10 catégories de services d'impression et de marquage : documents, bannières, stickers, textile DTF, objets UV DTF, sublimation, lamination, badges, tampons et broderie.",
+    equipmentTitle: "Inventaire des 14 Équipements de l'Atelier — Joysun Printing",
+    equipmentDescription: "Découvrez notre parc de 14 équipements d'impression, découpe, lamination et pressage thermique à Yaoundé.",
+    quoteTitle: "Demander un Devis d'Impression sur WhatsApp — Joysun Printing",
+    quoteDescription: "Formulaire de devis personnalisé pour vos travaux d'impression. Récapitulatif structuré transmis instantanément sur WhatsApp.",
+    contactTitle: "Contact & Localisation à Yaoundé — Joysun Printing",
+    contactDescription: "Coordonnées, horaires d'ouverture et localisation de l'atelier Joysun Printing à Yaoundé, Cameroun."
+  },
+  nav: {
+    skipLink: "Aller au contenu principal",
+    home: "Accueil",
+    services: "Services",
+    equipment: "Équipements",
+    quote: "Demander un devis",
+    contact: "Contact",
+    quoteBtn: "Devis rapide",
+    langToggle: "Sélecteur de langue",
+    logoAria: "Joysun Printing Accueil",
+    menuOpen: "Ouvrir le menu de navigation",
+    menuClose: "Fermer le menu de navigation"
+  },
+  hero: {
+    badge: "Atelier d'impression & personnalisation — Yaoundé",
+    title: "Impression professionnelle, grand format et marquage textile",
+    subtitle: "Atelier technique comprenant 14 équipements répertoriés : impression numérique A4/A3, bâches, stickers avec découpe, transferts DTF, sublimation, broderie et tampons encreurs.",
+    ctaQuote: "Demander un devis",
+    ctaServices: "Voir les 10 catégories de services"
+  },
+  atouts: {
+    equipments: "14 équipements répertoriés",
+    equipmentsDesc: "Inventaire des capacités d'atelier",
+    quote: "Devis orienté WhatsApp",
+    quoteDesc: "Transmission rapide de vos critères",
+    location: "Atelier basé à Yaoundé",
+    locationDesc: "Retrait ou livraison selon modalités à convenir"
+  },
+  services_preview: {
+    badge: "Catalogue de prestations",
+    title: "Nos services phares",
+    subtitle: "Découvrez une sélection de nos prestations d'impression et de marquage les plus demandées.",
+    seeAll: "Consulter les 10 catégories de services",
+    quoteForService: "Demander un devis pour ce service"
+  },
+  services_page: {
+    badge: "Catalogue exhaustif",
+    title: "Nos 10 catégories de services",
+    subtitle: "Chaque prestation est réalisée selon les spécifications techniques de nos équipements d'atelier. Sélectionnez une catégorie pour demander un devis.",
+    quoteBtn: "Demander un devis pour ce service",
+    equipmentPrefix: "Réalisé avec :",
+    notePrefix: "Précision technique :"
+  },
+  equipment_preview: {
+    badge: "Inventaire technique",
+    title: "Aperçu des équipements de l'atelier",
+    subtitle: "Un ensemble de 14 équipements assurant l'autonomie technique pour chaque étape : impression, découpe, lamination et pressage.",
+    seeAll: "Consulter l'inventaire des 14 équipements",
+    qtyLabel: "Quantité :",
+    plotterTitle: "Plotter de découpe (Équipement 04) :",
+    plotterNote: "Équipement de découpe grand format dédié à la découpe de stickers et vinyles selon gabarit.",
+    heatpressTitle: "Presse thermique hydraulique automatique (Équipement 13) :",
+    heatpressNote: "Presse industrielle assurant le pressage thermique de tous les travaux textiles (DTF et sublimation)."
+  },
+  equipment_page: {
+    badge: "Capacités de production",
+    title: "Inventaire des 14 équipements de l'atelier",
+    subtitle: "Parc matériel répertorié par familles techniques pour couvrir l'ensemble de la chaîne d'impression et de façonnage.",
+    qtyLabel: "Quantité :",
+    capabilityLabel: "Capacité principale :",
+    serviceLabel: "Service associé :",
+    noteLabel: "Note technique :",
+    filterAll: "Tous les équipements",
+    photoPending: "Visuel en attente de photographie"
+  },
+  cta_banner: {
+    title: "Un projet d'impression ou de personnalisation ?",
+    subtitle: "Configurez les caractéristiques de votre demande et transmettez-la directement à notre atelier via WhatsApp.",
+    btn: "Accéder au formulaire de devis"
+  },
+  whatsapp_float: {
+    ariaLabel: "Ouvrir une discussion WhatsApp",
+    tooltip: "Besoin d'un renseignement ? Écrivez-nous sur WhatsApp",
+    defaultMessage: "Bonjour Joysun Printing, je vous contacte pour un renseignement sur vos services d'impression."
+  },
+  footer: {
+    aboutTitle: "Joysun Printing",
+    aboutText: "Imprimerie et atelier de personnalisation basé à Yaoundé, Cameroun. Impression documentaire, grand format, marquage textile, objets promotionnels et tampons.",
+    navTitle: "Navigation",
+    contactTitle: "Coordonnées",
+    hoursTitle: "Horaires d'ouverture",
+    addressLabel: "Adresse :",
+    phoneLabel: "Téléphone :",
+    emailLabel: "Email :",
+    whatsappLabel: "WhatsApp :",
+    weekdaysLabel: "Lundi - Vendredi :",
+    saturdayLabel: "Samedi :",
+    sundayLabel: "Dimanche :",
+    followUs: "Suivez-nous :",
+    rights: "Tous droits réservés. Joysun Printing.",
+    subline: "Atelier d'impression et façonnage — Yaoundé, Cameroun"
+  },
+  quote_page: {
+    badge: "Estimation directe",
+    title: "Demande de devis d'impression",
+    subtitle: "Renseignez les spécifications de votre commande. Un récapitulatif structuré sera généré pour transmission directe par WhatsApp.",
+    fileNoticeTitle: "Transmission de vos fichiers graphiques (Important)",
+    fileNoticeText: "Aucun fichier (PDF, AI, PSD, PNG, JPG) n'est téléversé sur ce site. Une fois votre formulaire validé, la conversation WhatsApp s'ouvrira avec votre récapitulatif : vous pourrez y joindre directement votre visuel.",
+    legendContact: "1. Vos coordonnées",
+    fullName: "Nom complet *",
+    phone: "Numéro de téléphone / WhatsApp *",
+    email: "Adresse email (optionnelle)",
+    legendProject: "2. Votre projet d'impression",
+    serviceCategory: "Catégorie de service *",
+    selectCategoryPlaceholder: "Sélectionnez une catégorie...",
+    specificProduct: "Produit ou travail spécifique souhaité *",
+    productPlaceholder: "Ex : T-shirts personnalisés, Bâche publicitaire, Flyers A5...",
+    quantity: "Quantité souhaitée *",
+    dimensions: "Dimensions ou format souhaité",
+    dimensionsPlaceholder: "Ex : A4, A3, 2m x 1m, 50mm x 50mm...",
+    material: "Matière ou support (si connu)",
+    materialPlaceholder: "Ex : Papier couché 250g, Bâche vinyle, Coton, Acrylique...",
+    colorOption: "Couleur d'impression",
+    colorQuadri: "Impression couleur (Quadri)",
+    colorBW: "Noir et blanc",
+    sidesOption: "Faces d'impression",
+    sideRecto: "Recto seul",
+    sideRectoVerso: "Recto-verso",
+    finishing: "Finitions demandées",
+    finishingPlaceholder: "Ex : Plastification mate, œillets, découpe à la forme...",
+    legendLogistics: "3. Délais et retrait",
+    urgency: "Date souhaitée et degré d'urgence",
+    urgencyStandard: "Délai standard",
+    urgencyUrgent: "Commande urgente (délai court)",
+    deliveryPref: "Modalités de retrait ou acheminement",
+    deliveryPickup: "Retrait à l'atelier (Yaoundé)",
+    deliveryShipping: "Selon modalités à convenir",
+    instructions: "Instructions ou remarques complémentaires",
+    instructionsPlaceholder: "Précisions techniques, références de couleurs, contraintes particulières...",
+    charLimitNotice: "Caractères restants :",
+    submitBtn: "Transmettre ma demande sur WhatsApp",
+    validationErrorTitle: "Veuillez compléter ou corriger les champs obligatoires suivants :",
+    errFullName: "Veuillez renseigner votre nom complet.",
+    errPhone: "Veuillez renseigner un numéro de téléphone / WhatsApp valide.",
+    errCategory: "Veuillez sélectionner une catégorie de service.",
+    errProduct: "Veuillez préciser le produit ou travail souhaité.",
+    errQuantity: "Veuillez indiquer une quantité valide (au moins 1).",
+    successGenerating: "Génération du lien WhatsApp en cours..."
+  },
+  contact_page: {
+    badge: "Échanger avec notre équipe",
+    title: "Contact & Localisation",
+    subtitle: "Pour toute question, demande de renseignements ou visite à notre atelier de Yaoundé.",
+    workshopTitle: "Notre atelier à Yaoundé",
+    directContactTitle: "Lignes directes",
+    hoursTitle: "Horaires d'accueil",
+    socialsTitle: "Réseaux sociaux",
+    chatWhatsAppBtn: "Démarrer une discussion WhatsApp",
+    cityLabel: "Ville :",
+    countryLabel: "Pays :",
+    landmarkLabel: "Localisation :"
+  },
+  common: {
+    equipmentLabel: "Équipement associé :",
+    prudenceLabel: "Note technique :",
+    quantityBadge: "Qté :",
+    categoryPrefix: "Catégorie",
+    equipmentPrefix: "Équipement",
+    learnMore: "En savoir plus",
+    close: "Fermer",
+    menu: "Menu",
+    arrowNext: "→"
+  }
+};

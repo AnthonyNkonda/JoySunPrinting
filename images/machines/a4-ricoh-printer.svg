@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%" fill="none" aria-hidden="true">
+  <rect width="400" height="300" fill="#FAF8F5"/>
+  <rect x="20" y="20" width="360" height="260" rx="8" fill="#FFFFFF" stroke="#E4DFD7" stroke-width="2"/>
+  <g transform="translate(130, 65)" stroke="#18181B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Corps imprimante de bureau A4 -->
+    <rect x="10" y="45" width="120" height="70" rx="6" fill="#F4EFEA"/>
+    <!-- Bac d'alimentation papier arrière -->
+    <path d="M30 45 L30 15 L110 15 L110 45" fill="#FFFFFF"/>
+    <!-- Fente de sortie et feuille papier -->
+    <rect x="25" y="85" width="90" height="8" rx="2" fill="#FFFFFF" stroke="#C81E25" stroke-width="2"/>
+    <path d="M35 95 L35 125 L105 125 L105 95" fill="#FFFFFF"/>
+    <!-- Panneau de contrôle -->
+    <rect x="90" y="55" width="30" height="15" rx="2" fill="#18181B"/>
+    <circle cx="100" cy="62" r="2" fill="#C81E25"/>
+  </g>
+  <text x="200" y="225" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#18181B" text-anchor="middle">A4 Ricoh printer</text>
+  <text x="200" y="248" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#52525B" text-anchor="middle">[Visuel en attente de photographie]</text>
+</svg>
+

@@ -1,0 +1,181 @@
+/**
+ * English Dictionary for Joysun Printing
+ * Exposed on window.I18N_EN
+ */
+window.I18N_EN = {
+  meta: {
+    siteTitle: "Joysun Printing — Commercial Printing, Large Format & Customisation in Yaoundé",
+    homeDescription: "Printing press in Yaoundé: document printing, large-format advertising, DTF garment branding, embroidery, custom stickers and stamps. 14 equipment items listed.",
+    servicesTitle: "Our Printing & Customisation Services — Joysun Printing",
+    servicesDescription: "Catalogue of our 10 printing and branding categories: documents, banners, stickers, DTF textiles, UV DTF objects, sublimation, lamination, badges, stamps and embroidery.",
+    equipmentTitle: "14 Workshop Equipment Inventory — Joysun Printing",
+    equipmentDescription: "Explore our fleet of 14 machines for printing, cutting, laminating, and heat pressing in Yaoundé.",
+    quoteTitle: "Request a Printing Quote on WhatsApp — Joysun Printing",
+    quoteDescription: "Custom quote request form for your printing jobs. Structured summary sent instantly via WhatsApp.",
+    contactTitle: "Contact & Location in Yaoundé — Joysun Printing",
+    contactDescription: "Contact details, opening hours, and workshop location of Joysun Printing in Yaoundé, Cameroon."
+  },
+  nav: {
+    skipLink: "Skip to main content",
+    home: "Home",
+    services: "Services",
+    equipment: "Equipment",
+    quote: "Request a Quote",
+    contact: "Contact",
+    quoteBtn: "Quick Quote",
+    langToggle: "Language selector",
+    logoAria: "Joysun Printing Home",
+    menuOpen: "Open navigation menu",
+    menuClose: "Close navigation menu"
+  },
+  hero: {
+    badge: "Printing & Customisation Workshop — Yaoundé",
+    title: "Professional Printing, Large Format and Textile Branding",
+    subtitle: "Technical workshop comprising 14 dedicated equipment items: A4/A3 digital document printing, banners, stickers with contour cutting, DTF garment transfers, sublimation, embroidery and rubber stamps.",
+    ctaQuote: "Request a Quote",
+    ctaServices: "Explore all 10 Services"
+  },
+  atouts: {
+    equipments: "14 equipment items listed",
+    equipmentsDesc: "Workshop equipment inventory",
+    quote: "WhatsApp-Ready Quote",
+    quoteDesc: "Fast transmission of job criteria",
+    location: "Workshop in Yaoundé",
+    locationDesc: "Collection or delivery, terms to be agreed"
+  },
+  services_preview: {
+    badge: "Services Catalogue",
+    title: "Featured Services",
+    subtitle: "Explore a selection of our most requested printing, branding, and finishing services.",
+    seeAll: "Browse all 10 service categories",
+    quoteForService: "Request a quote for this service"
+  },
+  services_page: {
+    badge: "Full Catalogue",
+    title: "Our 10 Service Categories",
+    subtitle: "Each service is produced according to our workshop equipment specifications. Select a category to request a quote.",
+    quoteBtn: "Request a quote for this service",
+    equipmentPrefix: "Produced with:",
+    notePrefix: "Technical note:"
+  },
+  equipment_preview: {
+    badge: "Technical Inventory",
+    title: "Workshop Machinery Overview",
+    subtitle: "A fleet of 14 equipment items providing technical autonomy across every stage: printing, cutting, laminating, and heat pressing.",
+    seeAll: "Browse full 14 equipment inventory",
+    qtyLabel: "Quantity:",
+    plotterTitle: "Plotter machine (Equipment 04):",
+    plotterNote: "Dedicated large format cutting plotter for stickers and vinyl shapes.",
+    heatpressTitle: "Automatic hydraulic heat press (Equipment 13):",
+    heatpressNote: "Industrial press providing heat transfer for all textile jobs (DTF and sublimation)."
+  },
+  equipment_page: {
+    badge: "Production Capabilities",
+    title: "Workshop Equipment Inventory (14 Units)",
+    subtitle: "Equipment fleet grouped by technical family covering the entire printing and finishing workflow.",
+    qtyLabel: "Quantity:",
+    capabilityLabel: "Main capability:",
+    serviceLabel: "Associated service:",
+    noteLabel: "Technical note:",
+    filterAll: "All equipment",
+    photoPending: "Image pending photography"
+  },
+  cta_banner: {
+    title: "Have a printing or branding project?",
+    subtitle: "Configure your job specifications and send your inquiry directly to our workshop team via WhatsApp.",
+    btn: "Go to Quote Request Form"
+  },
+  whatsapp_float: {
+    ariaLabel: "Open WhatsApp conversation",
+    tooltip: "Need assistance? Message us on WhatsApp",
+    defaultMessage: "Hello Joysun Printing, I would like to inquire about your printing services."
+  },
+  footer: {
+    aboutTitle: "Joysun Printing",
+    aboutText: "Commercial printing and customisation workshop based in Yaoundé, Cameroon. Document printing, large format banners, apparel branding, promotional items, and rubber stamps.",
+    navTitle: "Navigation",
+    contactTitle: "Contact Information",
+    hoursTitle: "Opening Hours",
+    addressLabel: "Address:",
+    phoneLabel: "Phone:",
+    emailLabel: "Email:",
+    whatsappLabel: "WhatsApp:",
+    weekdaysLabel: "Monday - Friday:",
+    saturdayLabel: "Saturday:",
+    sundayLabel: "Sunday:",
+    followUs: "Follow us:",
+    rights: "All rights reserved. Joysun Printing.",
+    subline: "Printing and finishing workshop — Yaoundé, Cameroon"
+  },
+  quote_page: {
+    badge: "Direct Estimation",
+    title: "Request a Printing Quote",
+    subtitle: "Provide your job specifications below. A structured summary will be generated for direct transmission via WhatsApp.",
+    fileNoticeTitle: "Submitting Your Artwork Files (Important)",
+    fileNoticeText: "No design files (PDF, AI, PSD, PNG, JPG) are uploaded to this website. Once you submit the form, your WhatsApp chat will open with your job summary, where you can attach your artwork directly.",
+    legendContact: "1. Your Contact Details",
+    fullName: "Full Name *",
+    phone: "Phone / WhatsApp Number *",
+    email: "Email Address (optional)",
+    legendProject: "2. Your Printing Project",
+    serviceCategory: "Service Category *",
+    selectCategoryPlaceholder: "Select a category...",
+    specificProduct: "Specific Product or Required Job *",
+    productPlaceholder: "E.g.: Custom T-shirts, Advertising Banner, A5 Flyers...",
+    quantity: "Required Quantity *",
+    dimensions: "Dimensions or Required Format",
+    dimensionsPlaceholder: "E.g.: A4, A3, 2m x 1m, 50mm x 50mm...",
+    material: "Material or Substrate (if known)",
+    materialPlaceholder: "E.g.: 250g Gloss Paper, Vinyl Banner, Cotton, Acrylic...",
+    colorOption: "Printing Colour",
+    colorQuadri: "Full Colour (CMYK)",
+    colorBW: "Black and White",
+    sidesOption: "Print Sides",
+    sideRecto: "Single-sided",
+    sideRectoVerso: "Double-sided",
+    finishing: "Finishing Requirements",
+    finishingPlaceholder: "E.g.: Matte lamination, eyelets, contour cut...",
+    legendLogistics: "3. Schedule and Collection",
+    urgency: "Required Completion Date and Urgency",
+    urgencyStandard: "Standard turnaround",
+    urgencyUrgent: "Urgent turnaround",
+    deliveryPref: "Collection or Dispatch Preference",
+    deliveryPickup: "Workshop collection (Yaoundé)",
+    deliveryShipping: "Terms to be agreed",
+    instructions: "Additional Instructions",
+    instructionsPlaceholder: "Technical notes, pantone/colour references, specific constraints...",
+    charLimitNotice: "Remaining characters:",
+    submitBtn: "Send Request via WhatsApp",
+    validationErrorTitle: "Please complete or correct the following mandatory fields:",
+    errFullName: "Please enter your full name.",
+    errPhone: "Please enter a valid phone / WhatsApp number.",
+    errCategory: "Please select a service category.",
+    errProduct: "Please specify the requested product or job.",
+    errQuantity: "Please indicate a valid quantity (at least 1).",
+    successGenerating: "Generating WhatsApp link..."
+  },
+  contact_page: {
+    badge: "Get in touch with our team",
+    title: "Contact & Location",
+    subtitle: "For any inquiry, quote verification, or workshop visits in Yaoundé.",
+    workshopTitle: "Our Workshop in Yaoundé",
+    directContactTitle: "Direct Lines",
+    hoursTitle: "Opening Hours",
+    socialsTitle: "Social Networks",
+    chatWhatsAppBtn: "Start WhatsApp Chat",
+    cityLabel: "City:",
+    countryLabel: "Country:",
+    landmarkLabel: "Location:"
+  },
+  common: {
+    equipmentLabel: "Associated equipment:",
+    prudenceLabel: "Technical note:",
+    quantityBadge: "Qty:",
+    categoryPrefix: "Category",
+    equipmentPrefix: "Equipment",
+    learnMore: "Learn more",
+    close: "Close",
+    menu: "Menu",
+    arrowNext: "→"
+  }
+};
