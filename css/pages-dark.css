@@ -1,0 +1,1169 @@
+/**
+ * Aesthetic Overhaul — Joysun Printing (passe esthétique)
+ * Sections sombres alternées, hero expressif, marquee, bandeau about, 
+ * CTA rouge pleine largeur, typographie expressive Bebas Neue.
+ * Accessibilité : contrastes AA, reduced-motion, aria-hidden décoratifs.
+ */
+
+/* ==========================================================================
+   HERO EXPRESSIF — Page d'accueil
+   fond sombre full-width, photo machine en bg, overlay, filigrane décoratif
+   ========================================================================== */
+
+.hero-section {
+  position: relative;
+  padding-top: var(--space-16);
+  padding-bottom: var(--space-16);
+  background-color: var(--color-surface-dark);
+  overflow: hidden;
+  border-bottom: none;
+}
+
+.hero-section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(135deg, rgba(200,30,37,0.07) 0%, transparent 60%);
+  z-index: 0;
+}
+
+/* Photo de machine en arrière-plan */
+.hero-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+  opacity: 0.12;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Halo rouge radial */
+.hero-halo {
+  position: absolute;
+  bottom: -10%;
+  right: -5%;
+  width: min(55vw, 420px);
+  height: min(55vw, 420px);
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--color-primary-glow) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Filigrane décoratif Bebas */
+.hero-watermark {
+  position: absolute;
+  bottom: -2%;
+  left: -1%;
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-watermark);
+  line-height: 0.85;
+  color: rgba(255,255,255,0.03);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+/* Badge hero sombre */
+.hero-section .hero-badge .badge-primary {
+  background-color: rgba(200,30,37,0.18);
+  color: var(--color-primary-light);
+  border: 1px solid rgba(200,30,37,0.3);
+}
+
+.hero-section .hero-title {
+  color: var(--color-text-on-dark);
+  font-size: clamp(2.2rem, 5.5vw, 4.5rem);
+  letter-spacing: -0.01em;
+  line-height: 1.06;
+  margin-bottom: var(--space-6);
+}
+
+/* Lignes du titre héro pour reveal clip-path */
+.hero-line {
+  display: block;
+  overflow: hidden;
+}
+
+.hero-line-inner {
+  display: block;
+  transform: translateY(100%);
+  opacity: 0;
+  transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1), opacity 500ms ease;
+}
+
+.hero-line-inner.line-revealed {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.hero-line-inner:nth-child(1) { transition-delay: 0ms; }
+.hero-line-inner:nth-child(2) { transition-delay: 80ms; }
+.hero-line-inner:nth-child(3) { transition-delay: 160ms; }
+
+.hero-section .hero-subtitle {
+  color: var(--color-text-muted-on-dark);
+}
+
+/* Filet décoratif rouge sous le hero */
+.hero-filet {
+  display: block;
+  width: 48px;
+  height: 3px;
+  background-color: var(--color-primary);
+  border-radius: 2px;
+  margin: 0 auto var(--space-5);
+}
+
+/* Bouton secondaire adapté dark */
+.hero-section .btn-secondary {
+  background-color: rgba(255,255,255,0.08);
+  color: var(--color-text-on-dark);
+  border-color: var(--color-border-dark);
+}
+.hero-section .btn-secondary:hover {
+  background-color: rgba(255,255,255,0.14);
+  color: var(--color-text-on-dark);
+  border-color: rgba(255,255,255,0.2);
+}
+
+/* Lien réalisations dans le hero */
+.hero-section p a {
+  color: var(--color-text-muted-on-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.hero-section p a:hover {
+  color: var(--color-primary-light);
+}
+
+/* ==========================================================================
+   ATOUTS — Section sombre, 3 blocs larges avec grand SVG
+   ========================================================================== */
+
+.atouts-section {
+  padding-top: var(--space-12);
+  padding-bottom: var(--space-12);
+  background-color: var(--color-card-dark);
+  border-bottom: none;
+  position: relative;
+}
+
+.atouts-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .atouts-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.atout-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding: var(--space-8) var(--space-6);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-surface-dark);
+  border: 1px solid var(--color-border-dark);
+  box-shadow: none;
+  transition: transform var(--transition-spring), border-color var(--transition-fast), box-shadow var(--transition-fast);
+  position: relative;
+  overflow: hidden;
+}
+
+.atout-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-primary-deep));
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.atout-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(200,30,37,0.3);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.4), 0 0 0 1px rgba(200,30,37,0.1);
+}
+
+.atout-card:hover::before {
+  opacity: 1;
+}
+
+.atout-icon {
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  background-color: rgba(200,30,37,0.12);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(200,30,37,0.2);
+}
+
+.atout-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.atout-title {
+  font-family: var(--font-family-display);
+  font-size: 1.4rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--color-text-on-dark);
+  margin-bottom: var(--space-1);
+}
+
+.atout-desc {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted-on-dark);
+  margin-bottom: 0;
+}
+
+/* ==========================================================================
+   MARQUEE — Bande de services en défilement
+   ========================================================================== */
+
+.marquee-section-wrapper {
+  background-color: var(--color-surface-dark);
+  padding: 0;
+}
+
+/* ==========================================================================
+   SERVICES PHARES — Section claire
+   ========================================================================== */
+
+.services-featured-section {
+  background-color: var(--color-bg);
+  padding-top: var(--space-16);
+  padding-bottom: var(--space-16);
+}
+
+.services-grid-preview {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  margin-bottom: var(--space-10);
+}
+
+@media (min-width: 768px) {
+  .services-grid-preview {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.service-card-preview {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border-top: 3px solid transparent;
+  transition: transform var(--transition-spring), box-shadow var(--transition-normal), border-color var(--transition-fast);
+}
+
+.service-card-preview:hover {
+  transform: translateY(-3px);
+  border-top-color: var(--color-primary);
+  box-shadow: var(--shadow-lg);
+}
+
+.service-card-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.service-card-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform var(--transition-fast);
+}
+
+.service-card-preview:hover .service-card-icon {
+  transform: scale(1.05);
+}
+
+/* ==========================================================================
+   ÉQUIPEMENTS PREVIEW — Section sombre alternée
+   ========================================================================== */
+
+.equipment-dark-section {
+  background-color: var(--color-surface-dark);
+  padding-top: var(--space-16);
+  padding-bottom: var(--space-16);
+  position: relative;
+  border-top: 1px solid var(--color-border-dark);
+  border-bottom: 1px solid var(--color-border-dark);
+}
+
+.equipment-dark-section .section-title {
+  color: var(--color-text-on-dark);
+}
+
+.equipment-dark-section .section-subtitle {
+  color: var(--color-text-muted-on-dark);
+}
+
+/* Numéro de machine décoratif */
+.equip-number-deco {
+  font-family: var(--font-family-display);
+  font-size: 3.5rem;
+  color: rgba(255,255,255,0.05);
+  line-height: 1;
+  position: absolute;
+  top: var(--space-4);
+  right: var(--space-4);
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Carte équipement sur fond sombre */
+.card-dark-equip {
+  background-color: var(--color-card-dark);
+  border: 1px solid var(--color-border-dark);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: transform var(--transition-spring), border-color var(--transition-fast), box-shadow var(--transition-fast);
+  position: relative;
+}
+
+.card-dark-equip:hover {
+  transform: translateY(-3px);
+  border-color: rgba(200,30,37,0.35);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.5);
+}
+
+.card-dark-equip .card-media {
+  background-color: var(--color-surface-dark);
+}
+
+.card-dark-equip h3 {
+  color: var(--color-text-on-dark);
+}
+
+.card-dark-equip .badge-primary {
+  background-color: rgba(200,30,37,0.18);
+  color: var(--color-primary-light);
+}
+
+.card-dark-equip p {
+  color: var(--color-text-muted-on-dark);
+}
+
+/* Notes techniques boîte sombre */
+.technical-notes-box {
+  margin-top: var(--space-8);
+  margin-bottom: var(--space-8);
+  background-color: var(--color-card-dark);
+  border: 1px solid var(--color-border-dark);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .technical-notes-box {
+    flex-direction: row;
+    gap: var(--space-8);
+  }
+}
+
+.tech-note-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  flex: 1;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted-on-dark);
+}
+
+.tech-note-item svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--color-primary);
+}
+
+.tech-note-item strong {
+  color: var(--color-text-on-dark);
+}
+
+/* Bouton secondaire adapté dark pour liens "Voir tout" */
+.equipment-dark-section .btn-secondary {
+  background-color: rgba(255,255,255,0.07);
+  color: var(--color-text-on-dark);
+  border-color: var(--color-border-dark);
+}
+.equipment-dark-section .btn-secondary:hover {
+  background-color: rgba(255,255,255,0.12);
+  color: var(--color-text-on-dark);
+  border-color: rgba(255,255,255,0.18);
+}
+
+/* ==========================================================================
+   BANDEAU ABOUT / ATELIER — image + texte (pleine largeur)
+   ========================================================================== */
+
+.about-band {
+  position: relative;
+  background-color: var(--color-card-dark);
+  border-top: 1px solid var(--color-border-dark);
+  border-bottom: 1px solid var(--color-border-dark);
+  overflow: hidden;
+}
+
+.about-band-inner {
+  display: grid;
+  grid-template-columns: 1fr;
+  min-height: 320px;
+}
+
+@media (min-width: 768px) {
+  .about-band-inner {
+    grid-template-columns: 1fr 1fr;
+    min-height: 380px;
+  }
+}
+
+.about-band-image {
+  position: relative;
+  overflow: hidden;
+  min-height: 220px;
+}
+
+.about-band-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0.75;
+  transition: transform 600ms cubic-bezier(0.22,1,0.36,1), opacity var(--transition-normal);
+}
+
+.about-band:hover .about-band-image img {
+  transform: scale(1.03);
+  opacity: 0.85;
+}
+
+.about-band-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: var(--space-10) var(--space-8);
+  position: relative;
+  z-index: 1;
+}
+
+.about-band-content h2 {
+  font-family: var(--font-family-display);
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  letter-spacing: 0.04em;
+  color: var(--color-text-on-dark);
+  margin-bottom: var(--space-4);
+}
+
+.about-band-content p {
+  color: var(--color-text-muted-on-dark);
+  margin-bottom: var(--space-6);
+  font-size: var(--font-size-base);
+}
+
+.about-band-content .btn-secondary {
+  align-self: flex-start;
+  background-color: rgba(255,255,255,0.08);
+  color: var(--color-text-on-dark);
+  border-color: var(--color-border-dark);
+}
+.about-band-content .btn-secondary:hover {
+  background-color: rgba(255,255,255,0.14);
+  color: var(--color-text-on-dark);
+}
+
+/* ==========================================================================
+   CTA BANNER — Section rouge pleine largeur
+   ========================================================================== */
+
+.cta-banner-section {
+  background-color: var(--color-primary);
+  padding-top: var(--space-16);
+  padding-bottom: var(--space-16);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Halo sombre derrière le CTA */
+.cta-banner-section::before {
+  content: "";
+  position: absolute;
+  top: -40%;
+  right: -10%;
+  width: 55vw;
+  height: 55vw;
+  max-width: 500px;
+  max-height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(154,18,25,0.6) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* Filigrane "PRINT" derrière */
+.cta-banner-section::after {
+  content: "PRINT";
+  position: absolute;
+  bottom: -5%;
+  left: -1%;
+  font-family: var(--font-family-display);
+  font-size: clamp(5rem, 15vw, 12rem);
+  line-height: 0.85;
+  letter-spacing: 0.04em;
+  color: rgba(255,255,255,0.05);
+  pointer-events: none;
+  user-select: none;
+}
+
+.cta-banner-card {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.cta-banner-card h2 {
+  font-family: var(--font-family-display);
+  font-size: clamp(2rem, 5vw, 3.75rem);
+  letter-spacing: 0.04em;
+  color: var(--color-white);
+  margin-bottom: var(--space-4);
+  line-height: 1.04;
+}
+
+.cta-banner-card p {
+  color: rgba(255,255,255,0.88);
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--space-8);
+}
+
+.cta-banner-card .btn-primary {
+  background-color: var(--color-white);
+  color: var(--color-primary);
+  border-color: var(--color-white);
+  font-weight: 700;
+}
+
+.cta-banner-card .btn-primary:hover {
+  background-color: var(--color-bg);
+  border-color: var(--color-bg);
+  color: var(--color-primary-hover);
+}
+
+/* ==========================================================================
+   SECTIONS STANDARD — Variantes dark/light pour les pages internes
+   ========================================================================== */
+
+.section-padding {
+  padding-top: var(--space-16);
+  padding-bottom: var(--space-16);
+}
+
+.section-padding-sm {
+  padding-top: var(--space-12);
+  padding-bottom: var(--space-12);
+}
+
+.section-header {
+  text-align: center;
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: var(--space-10);
+}
+
+.section-header .section-eyebrow {
+  margin-bottom: var(--space-3);
+}
+
+.section-title {
+  margin-bottom: var(--space-3);
+}
+
+.section-subtitle {
+  font-family: var(--font-family-accent);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-normal);
+}
+
+.section-footer-action {
+  text-align: center;
+  margin-top: var(--space-10);
+}
+
+/* Sections dark : section-title et section-subtitle adaptées */
+.section-dark .section-header .section-title {
+  color: var(--color-text-on-dark);
+}
+.section-dark .section-header .section-subtitle {
+  color: var(--color-text-muted-on-dark);
+}
+.section-dark .section-header .badge-neutral {
+  background-color: rgba(255,255,255,0.08);
+  color: var(--color-text-muted-on-dark);
+  border-color: var(--color-border-dark);
+}
+
+/* Sections rouges : adaptation */
+.section-red .section-header .section-title {
+  color: var(--color-white);
+}
+.section-red .section-header .section-subtitle {
+  color: rgba(255,255,255,0.8);
+}
+
+/* ==========================================================================
+   PAGE SERVICES — Section catalogue light + FAQ dark
+   ========================================================================== */
+
+.services-catalog-section {
+  background-color: var(--color-bg);
+  padding-top: var(--space-16);
+  padding-bottom: var(--space-16);
+}
+
+.services-catalog-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .services-catalog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  .services-catalog-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* FAQ section dark */
+.faq-section {
+  background-color: var(--color-surface-dark);
+  border-top: none;
+  padding-top: var(--space-16);
+  padding-bottom: var(--space-16);
+}
+
+.faq-list {
+  max-width: 840px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.faq-item {
+  background-color: var(--color-card-dark);
+  border: 1px solid var(--color-border-dark);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.faq-item[open] {
+  border-color: rgba(200,30,37,0.4);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.faq-question {
+  list-style: none;
+  cursor: pointer;
+  padding: var(--space-4) var(--space-5);
+  min-height: var(--touch-target-min);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  font-weight: 600;
+  font-size: var(--font-size-base);
+  color: var(--color-text-on-dark);
+  line-height: 1.4;
+  transition: background-color var(--transition-fast);
+}
+
+.faq-question::-webkit-details-marker {
+  display: none;
+}
+
+.faq-question:hover {
+  background-color: rgba(255,255,255,0.04);
+}
+
+.faq-question svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: var(--color-primary);
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.faq-item[open] .faq-question svg {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  padding: 0 var(--space-5) var(--space-4);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted-on-dark);
+  line-height: var(--line-height-normal);
+  border-top: 1px solid var(--color-border-dark);
+}
+
+/* ==========================================================================
+   PAGE ÉQUIPEMENTS — Catalogue dark
+   ========================================================================== */
+
+.equipment-catalog-section {
+  background-color: var(--color-surface-dark);
+  padding-top: var(--space-16);
+  padding-bottom: var(--space-16);
+}
+
+.family-group {
+  margin-bottom: var(--space-12);
+}
+
+.family-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--color-border-dark);
+}
+
+.family-title {
+  font-family: var(--font-family-display);
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  letter-spacing: 0.05em;
+  color: var(--color-text-on-dark);
+  font-weight: 400;
+}
+
+.family-header .badge-neutral {
+  background-color: rgba(255,255,255,0.07);
+  color: var(--color-text-muted-on-dark);
+  border-color: var(--color-border-dark);
+}
+
+.equipment-catalog-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 640px) {
+  .equipment-catalog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .equipment-catalog-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.equipment-catalog-card {
+  background-color: var(--color-card-dark) !important;
+  border-color: var(--color-border-dark) !important;
+}
+
+.equipment-catalog-card:hover {
+  border-color: rgba(200,30,37,0.35) !important;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.5) !important;
+}
+
+.equipment-catalog-card .card-media {
+  background-color: var(--color-surface-dark);
+}
+
+.equipment-detail-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.equipment-detail-item {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-2);
+  font-size: var(--font-size-sm);
+}
+
+.equipment-detail-item strong {
+  color: var(--color-text-on-dark);
+  flex-shrink: 0;
+}
+
+.equipment-detail-item span {
+  color: var(--color-text-muted-on-dark);
+}
+
+.equipment-qty-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  background-color: rgba(255,255,255,0.07);
+  border: 1px solid var(--color-border-dark);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: var(--color-text-muted-on-dark);
+}
+
+.equipment-meta-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+  flex-wrap: wrap;
+}
+
+/* ==========================================================================
+   PAGE DEVIS — Fond sombre
+   ========================================================================== */
+
+.quote-page-section {
+  background-color: var(--color-surface-dark);
+  padding-top: var(--space-16);
+  padding-bottom: var(--space-16);
+}
+
+.quote-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+  align-items: start;
+}
+
+@media (min-width: 1024px) {
+  .quote-layout {
+    grid-template-columns: 1.65fr 1fr;
+  }
+}
+
+.quote-form-wrapper {
+  background-color: var(--color-card-dark);
+  border: 1px solid var(--color-border-dark);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8);
+}
+
+@media (max-width: 640px) {
+  .quote-form-wrapper {
+    padding: var(--space-5);
+  }
+}
+
+/* ==========================================================================
+   PAGE CONTACT — Fond alternant
+   ========================================================================== */
+
+.contact-page-section {
+  background-color: var(--color-surface-dark);
+  padding-top: var(--space-16);
+  padding-bottom: var(--space-16);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+}
+
+@media (min-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1.2fr 1fr;
+  }
+}
+
+.contact-card {
+  background-color: var(--color-card-dark);
+  border: 1px solid var(--color-border-dark);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+}
+
+.contact-card-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  background-color: rgba(200,30,37,0.12);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-bottom: var(--space-4);
+}
+
+.contact-card-title {
+  font-size: var(--font-size-lg);
+  color: var(--color-text-on-dark);
+  margin-bottom: var(--space-2);
+}
+
+.contact-card p,
+.contact-card li,
+.contact-card span {
+  color: var(--color-text-muted-on-dark);
+}
+
+.contact-card a:not(.btn) {
+  color: var(--color-primary-light);
+}
+
+/* Map placeholder dark */
+.map-placeholder {
+  background-color: var(--color-card-dark);
+  border: 1px solid var(--color-border-dark);
+  border-radius: var(--radius-lg);
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  color: var(--color-text-muted-on-dark);
+  font-size: var(--font-size-sm);
+  padding: var(--space-6);
+}
+
+/* ==========================================================================
+   PAGE RÉALISATIONS — Section galerie light/dark
+   ========================================================================== */
+
+.work-hero {
+  background-color: var(--color-surface-dark);
+  color: var(--color-text-on-dark);
+}
+
+.work-gallery-section {
+  background-color: var(--color-bg);
+  padding-top: var(--space-16);
+  padding-bottom: var(--space-16);
+}
+
+.work-gallery-item {
+  border-color: var(--color-border);
+  background-color: var(--color-surface-alt);
+}
+
+.work-gallery-item:hover {
+  border-color: var(--color-primary);
+}
+
+.work-cta-section {
+  background-color: var(--color-surface-dark);
+  padding-top: var(--space-16);
+  padding-bottom: var(--space-16);
+}
+
+.work-cta-section h2 {
+  color: var(--color-text-on-dark);
+}
+
+.work-cta-section p {
+  color: var(--color-text-muted-on-dark);
+}
+
+.work-cta-section .btn-secondary {
+  background-color: rgba(255,255,255,0.08);
+  color: var(--color-text-on-dark);
+  border-color: var(--color-border-dark);
+}
+
+.work-cta-section .btn-secondary:hover {
+  background-color: rgba(255,255,255,0.14);
+}
+
+/* ==========================================================================
+   HERO PAGES INTERNES (services, equipements, devis, contact, realisations)
+   ========================================================================== */
+
+.page-hero {
+  position: relative;
+  background-color: var(--color-surface-dark);
+  padding-top: var(--space-16);
+  padding-bottom: var(--space-12);
+  overflow: hidden;
+  border-bottom: 1px solid var(--color-border-dark);
+}
+
+/* Filigrane numérique/lettre décoratif */
+.page-hero-watermark {
+  position: absolute;
+  right: -2%;
+  bottom: -10%;
+  font-family: var(--font-family-display);
+  font-size: clamp(6rem, 18vw, 14rem);
+  line-height: 0.85;
+  color: rgba(255,255,255,0.03);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Halo rouge dans le héro des pages internes */
+.page-hero-halo {
+  position: absolute;
+  left: -5%;
+  top: -20%;
+  width: 40vw;
+  max-width: 320px;
+  height: 40vw;
+  max-height: 320px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--color-primary-glow) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.page-hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.page-hero h1 {
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-display-sm);
+  letter-spacing: 0.04em;
+  color: var(--color-text-on-dark);
+  font-weight: 400;
+  line-height: 1.04;
+  margin-bottom: var(--space-3);
+}
+
+.page-hero p {
+  color: var(--color-text-muted-on-dark);
+  font-size: var(--font-size-base);
+  max-width: 640px;
+  margin-bottom: 0;
+}
+
+/* ==========================================================================
+   FORMULAIRE DEVIS — Adaptation dark
+   ========================================================================== */
+
+.form-label {
+  color: var(--color-text-on-dark);
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  background-color: var(--color-surface-dark);
+  border-color: var(--color-border-dark);
+  color: var(--color-text-on-dark);
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+  color: rgba(161,161,170,0.6);
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  border-color: var(--color-primary);
+  background-color: var(--color-surface-dark);
+  color: var(--color-text-on-dark);
+}
+
+.form-select option {
+  background-color: var(--color-card-dark);
+  color: var(--color-text-on-dark);
+}
+
+.quote-aside {
+  background-color: var(--color-card-dark);
+  border: 1px solid var(--color-border-dark);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  position: sticky;
+  top: calc(var(--header-height) + var(--space-4));
+}
+
+.quote-aside h3 {
+  color: var(--color-text-on-dark);
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--space-4);
+}
+
+.quote-aside p,
+.quote-aside li {
+  color: var(--color-text-muted-on-dark);
+  font-size: var(--font-size-sm);
+}
+
+/* ==========================================================================
+   REDUCED MOTION — Toutes animations optionnelles désactivées
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-bg-img {
+    display: none;
+  }
+  .work-float-item,
+  .work-hero-emoji {
+    animation: none !important;
+  }
+  .about-band:hover .about-band-image img {
+    transform: none;
+  }
+  .atout-card:hover,
+  .card-dark-equip:hover {
+    transform: none;
+  }
+}
+

@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta.workTitle">Nos Réalisations — Joysun Printing Yaoundé</title>
+  <meta name="description"
+    content="Galerie de travaux réalisés par Joysun Printing à Yaoundé : documents, grand format, marquage textile, badges et objets."
+    data-i18n-meta="meta.workDescription">
+
+  <!-- Balises Open Graph / Réseaux sociaux -->
+  <meta property="og:title" content="Nos Réalisations — Joysun Printing Yaoundé">
+  <meta property="og:description" content="Galerie de travaux réalisés par Joysun Printing à Yaoundé.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://joysun.cm/realisations.html">
+  <meta property="og:site_name" content="Joysun Printing">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Balises Hreflang bilingues -->
+  <link rel="alternate" hreflang="fr" href="./realisations.html">
+  <link rel="alternate" hreflang="en" href="./realisations.html">
+  <link rel="alternate" hreflang="x-default" href="./realisations.html">
+
+  <!-- Données structurées JSON-LD LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Joysun Printing",
+    "description": "Galerie de travaux réalisés par Joysun Printing à Yaoundé.",
+    "url": "https://joysun.cm/realisations.html",
+    "telephone": "+237693048881",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rond-Point Express",
+      "addressLocality": "Yaoundé",
+      "addressCountry": "CM"
+    }
+  }
+  </script>
+
+  <!-- Feuilles de style CSS natives (Zéro CDN, zéro dépendance) -->
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages.css">
+</head>
+
+<body>
+
+  <!-- Lien d'évitement accessible au clavier -->
+  <a href="#main-content" class="skip-link" data-i18n="nav.skipLink">Aller au contenu principal</a>
+
+  <!-- ==========================================================================
+       EN-TÊTE DU SITE & NAVIGATION
+       ========================================================================== -->
+  <header class="site-header on-dark">
+    <div class="container">
+      <a href="index.html" class="site-logo" aria-label="Joysun Printing Accueil" data-i18n-aria-label="nav.logoAria">
+        <span class="site-logo-mark" aria-hidden="true">J</span>
+        <span class="site-logo-text">Joysun<span>Printing</span></span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Navigation principale">
+        <a href="index.html" class="nav-link" data-i18n="nav.home">Accueil</a>
+        <a href="services.html" class="nav-link" data-i18n="nav.services">Services</a>
+        <a href="equipements.html" class="nav-link" data-i18n="nav.equipment">Équipements</a>
+        <a href="realisations.html" class="nav-link active" data-i18n="nav.work" aria-current="page">Réalisations</a>
+        <a href="devis.html" class="nav-link" data-i18n="nav.quote">Demander un devis</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-selector" role="group" aria-label="Sélecteur de langue" data-i18n-aria-label="nav.langToggle">
+          <button type="button" class="lang-btn active" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <a href="devis.html" class="btn btn-primary btn-sm" data-i18n="nav.quoteBtn">Devis rapide</a>
+
+        <button type="button" class="mobile-nav-toggle" aria-expanded="false" aria-controls="mobile-nav-drawer"
+          aria-label="Ouvrir le menu de navigation" data-i18n-aria-label="nav.menuOpen">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav-drawer" class="mobile-drawer" aria-hidden="true">
+      <a href="index.html" class="nav-link" data-i18n="nav.home">Accueil</a>
+      <a href="services.html" class="nav-link" data-i18n="nav.services">Services</a>
+      <a href="equipements.html" class="nav-link" data-i18n="nav.equipment">Équipements</a>
+      <a href="realisations.html" class="nav-link active" data-i18n="nav.work" aria-current="page">Réalisations</a>
+      <a href="devis.html" class="nav-link" data-i18n="nav.quote">Demander un devis</a>
+      <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
+      <div style="margin-top: auto; padding-top: 1rem;">
+        <a href="devis.html" class="btn btn-primary btn-full" data-i18n="nav.quote">Demander un devis</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       CONTENU PRINCIPAL
+       ========================================================================== -->
+  <main id="main-content">
+
+    <div class="work-scroll-progress" aria-hidden="true"><span id="work-scroll-progress-bar"></span></div>
+
+    <section id="work-hero" class="work-hero on-dark" aria-labelledby="work-hero-title">
+      <div id="work-image-wall" class="work-image-wall" aria-hidden="true">
+          <div class="work-wall-column" style="--column-index:0">
+            <div class="work-wall-track">
+              <img src="./images/realisation/thumbs/realisation-01.webp" alt="" width="360" height="480" fetchpriority="high" decoding="async">
+              <img src="./images/realisation/thumbs/realisation-02.webp" alt="" width="360" height="480" fetchpriority="high" decoding="async">
+              <img src="./images/realisation/thumbs/realisation-03.webp" alt="" width="360" height="480" fetchpriority="high" decoding="async">
+            </div>
+          </div>
+          <div class="work-wall-column" style="--column-index:1">
+            <div class="work-wall-track">
+              <img src="./images/realisation/thumbs/realisation-04.webp" alt="" width="360" height="480" fetchpriority="high" decoding="async">
+              <img src="./images/realisation/thumbs/realisation-05.webp" alt="" width="360" height="480" fetchpriority="high" decoding="async">
+              <img src="./images/realisation/thumbs/realisation-06.webp" alt="" width="360" height="480" fetchpriority="high" decoding="async">
+            </div>
+          </div>
+          <div class="work-wall-column" style="--column-index:2">
+            <div class="work-wall-track">
+              <img src="./images/realisation/thumbs/realisation-07.webp" alt="" width="360" height="480" fetchpriority="high" decoding="async">
+              <img src="./images/realisation/thumbs/realisation-08.webp" alt="" width="360" height="480" fetchpriority="high" decoding="async">
+              <img src="./images/realisation/thumbs/realisation-09.webp" alt="" width="360" height="480" fetchpriority="high" decoding="async">
+            </div>
+          </div>
+          <div class="work-wall-column" style="--column-index:3">
+            <div class="work-wall-track">
+              <img src="./images/realisation/thumbs/realisation-10.webp" alt="" width="360" height="480" fetchpriority="high" decoding="async">
+              <img src="./images/realisation/thumbs/realisation-11.webp" alt="" width="360" height="480" fetchpriority="high" decoding="async">
+              <img src="./images/realisation/thumbs/realisation-12.webp" alt="" width="360" height="480" fetchpriority="high" decoding="async">
+            </div>
+          </div>
+          <div class="work-wall-column" style="--column-index:4">
+            <div class="work-wall-track">
+              <img src="./images/realisation/thumbs/realisation-13.webp" alt="" width="360" height="480" fetchpriority="high" decoding="async">
+              <img src="./images/realisation/thumbs/realisation-14.webp" alt="" width="360" height="480" fetchpriority="high" decoding="async">
+              <img src="./images/realisation/thumbs/realisation-15.webp" alt="" width="360" height="480" fetchpriority="high" decoding="async">
+            </div>
+          </div>
+          <div class="work-wall-column" style="--column-index:5">
+            <div class="work-wall-track">
+              <img src="./images/realisation/thumbs/realisation-16.webp" alt="" width="360" height="480" fetchpriority="high" decoding="async">
+              <img src="./images/realisation/thumbs/realisation-17.webp" alt="" width="270" height="480" fetchpriority="high" decoding="async">
+              <img src="./images/realisation/thumbs/realisation-18.webp" alt="" width="270" height="480" fetchpriority="high" decoding="async">
+            </div>
+          </div>
+      </div>
+      <div class="work-hero-scrim" aria-hidden="true"></div>
+      <div class="work-hero-content">
+        <span class="section-eyebrow" data-i18n="eyebrows.work">R?alisations</span>
+        <h1 id="work-hero-title" class="work-hero-title" data-i18n="work_page.title">Nos r?alisations</h1>
+        <p class="work-hero-subtitle" data-i18n="work_page.subtitle">Des travaux ? voir de pr?s</p>
+        <a class="work-scroll-hint" href="#work-gallery-title">
+          <span data-i18n="work_page.scrollHint">Faites d?filer</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <div id="work-image-rails" class="work-image-rails section-dark on-dark" aria-hidden="true"></div>
+
+    <section id="work-story" class="work-story section-dark on-dark" aria-hidden="true">
+      <div class="work-story-sticky">
+        <div id="work-story-track" class="work-story-track"></div>
+        <div class="work-story-progress"><span id="work-story-progress-bar"></span></div>
+      </div>
+    </section>
+
+    <!-- D. GALERIE COMPLÈTE -->
+    <section class="section-padding section-light on-light" aria-labelledby="work-gallery-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="eyebrows.gallery">Galerie complète</span>
+          <div class="section-badge">
+            <span class="badge badge-primary" data-i18n="work_page.galleryBadge">Galerie complète</span>
+          </div>
+          <h2 id="work-gallery-title" class="section-title" data-i18n="work_page.galleryTitle">Travaux réalisés</h2>
+          <p class="section-subtitle" data-i18n="work_page.gallerySubtitle">Sélectionnez une image pour l'agrandir.</p>
+        </div>
+
+        <div id="work-gallery-grid" class="work-gallery-grid">
+        <noscript>
+          <div class="work-gallery-grid work-gallery-grid-noscript">
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-01.webp" aria-label="Ouvrir la realisation 01"><img src="./images/realisation/thumbs/realisation-01.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-02.webp" aria-label="Ouvrir la realisation 02"><img src="./images/realisation/thumbs/realisation-02.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-03.webp" aria-label="Ouvrir la realisation 03"><img src="./images/realisation/thumbs/realisation-03.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-04.webp" aria-label="Ouvrir la realisation 04"><img src="./images/realisation/thumbs/realisation-04.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-05.webp" aria-label="Ouvrir la realisation 05"><img src="./images/realisation/thumbs/realisation-05.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-06.webp" aria-label="Ouvrir la realisation 06"><img src="./images/realisation/thumbs/realisation-06.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-07.webp" aria-label="Ouvrir la realisation 07"><img src="./images/realisation/thumbs/realisation-07.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-08.webp" aria-label="Ouvrir la realisation 08"><img src="./images/realisation/thumbs/realisation-08.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-09.webp" aria-label="Ouvrir la realisation 09"><img src="./images/realisation/thumbs/realisation-09.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-10.webp" aria-label="Ouvrir la realisation 10"><img src="./images/realisation/thumbs/realisation-10.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-11.webp" aria-label="Ouvrir la realisation 11"><img src="./images/realisation/thumbs/realisation-11.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-12.webp" aria-label="Ouvrir la realisation 12"><img src="./images/realisation/thumbs/realisation-12.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-13.webp" aria-label="Ouvrir la realisation 13"><img src="./images/realisation/thumbs/realisation-13.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-14.webp" aria-label="Ouvrir la realisation 14"><img src="./images/realisation/thumbs/realisation-14.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-15.webp" aria-label="Ouvrir la realisation 15"><img src="./images/realisation/thumbs/realisation-15.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-16.webp" aria-label="Ouvrir la realisation 16"><img src="./images/realisation/thumbs/realisation-16.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-17.webp" aria-label="Ouvrir la realisation 17"><img src="./images/realisation/thumbs/realisation-17.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-18.webp" aria-label="Ouvrir la realisation 18"><img src="./images/realisation/thumbs/realisation-18.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-19.webp" aria-label="Ouvrir la realisation 19"><img src="./images/realisation/thumbs/realisation-19.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-20.webp" aria-label="Ouvrir la realisation 20"><img src="./images/realisation/thumbs/realisation-20.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-21.webp" aria-label="Ouvrir la realisation 21"><img src="./images/realisation/thumbs/realisation-21.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-22.webp" aria-label="Ouvrir la realisation 22"><img src="./images/realisation/thumbs/realisation-22.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-23.webp" aria-label="Ouvrir la realisation 23"><img src="./images/realisation/thumbs/realisation-23.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          <a class="work-noscript-item" href="./images/realisation/medium/realisation-24.webp" aria-label="Ouvrir la realisation 24"><img src="./images/realisation/thumbs/realisation-24.webp" alt="" width="360" height="480" loading="lazy" decoding="async"></a>
+          </div>
+        </noscript>
+          <!-- Peuplé par js/realisations.js -->
+        </div>
+
+        <div class="work-gallery-actions">
+          <button type="button" id="work-show-more" class="btn btn-secondary btn-lg" style="display: none;"
+            data-i18n="work_page.showMore">
+            Voir plus
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANDEAU FINAL DEVIS + WHATSAPP -->
+    <section class="cta-banner-section section-red on-red" aria-labelledby="work-cta-title">
+      <div class="container">
+        <div class="cta-banner-card">
+          <h2 id="work-cta-title" data-i18n="cta_banner.title">Un projet d'impression ou de personnalisation ?</h2>
+          <p data-i18n="cta_banner.subtitle">
+            Précisez vos critères dans notre formulaire et transmettez votre demande directement via WhatsApp.
+          </p>
+          <div class="work-cta-actions">
+            <a href="devis.html" class="btn btn-primary btn-lg" data-i18n="cta_banner.btn">
+              Accéder au formulaire de devis
+            </a>
+            <a href="https://wa.me/237693048881" class="btn btn-whatsapp btn-lg" target="_blank"
+              rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.78 14.12c-.24.68-1.39 1.3-1.92 1.38-.49.08-1.12.11-3.62-.92-2.93-1.21-4.83-4.22-4.98-4.42-.14-.2-1.19-1.58-1.19-3.02 0-1.44.75-2.15 1.02-2.44.27-.29.6-.36.8-.36.2 0 .4 0 .58.01.19.01.44-.07.69.52.26.62.88 2.15.96 2.31.08.16.13.35.03.55-.1.2-.15.33-.3.51-.15.18-.32.4-.46.54-.15.15-.31.32-.13.63.18.31.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.49 1.53.31.15.49.13.67-.08.18-.21.78-.91.99-1.22.21-.31.42-.26.7-.16.28.1 1.78.84 2.08.99.31.15.51.23.58.36.08.13.08.76-.16 1.44z">
+                </path>
+              </svg>
+              <span data-i18n="contact_page.chatWhatsAppBtn">Démarrer une discussion WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="work-cursor" class="work-cursor" aria-hidden="true"><span data-i18n="work_page.cursorLabel">Voir</span></div>
+
+  <!-- LIGHTBOX ACCESSIBLE -->
+  <div id="work-lightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-hidden="true" inert
+    aria-label="Aperçu de la réalisation" data-i18n-aria-label="work_page.lightboxLabel">
+    <button type="button" id="lightbox-close" class="lightbox-btn lightbox-close-top" aria-label="Fermer"
+      data-i18n="work_page.lightboxClose" data-i18n-aria-label="work_page.lightboxClose">
+      Fermer
+    </button>
+    <div class="lightbox-dialog">
+      <div class="lightbox-stage">
+        <img id="lightbox-img" class="lightbox-img" src="" alt="">
+      </div>
+      <div class="lightbox-controls">
+        <button type="button" id="lightbox-prev" class="lightbox-btn" aria-label="Image précédente"
+          data-i18n-aria-label="work_page.lightboxPrev">
+          ←
+        </button>
+        <span id="lightbox-counter" class="lightbox-counter" aria-live="polite"></span>
+        <button type="button" id="lightbox-next" class="lightbox-btn" aria-label="Image suivante"
+          data-i18n-aria-label="work_page.lightboxNext">
+          →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bouton WhatsApp flottant -->
+  <a href="https://wa.me/237693048881" class="whatsapp-float" target="_blank" rel="noopener noreferrer"
+    aria-label="Ouvrir une discussion WhatsApp" data-i18n-aria-label="whatsapp_float.ariaLabel">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path
+        d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.78 14.12c-.24.68-1.39 1.3-1.92 1.38-.49.08-1.12.11-3.62-.92-2.93-1.21-4.83-4.22-4.98-4.42-.14-.2-1.19-1.58-1.19-3.02 0-1.44.75-2.15 1.02-2.44.27-.29.6-.36.8-.36.2 0 .4 0 .58.01.19.01.44-.07.69.52.26.62.88 2.15.96 2.31.08.16.13.35.03.55-.1.2-.15.33-.3.51-.15.18-.32.4-.46.54-.15.15-.31.32-.13.63.18.31.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.49 1.53.31.15.49.13.67-.08.18-.21.78-.91.99-1.22.21-.31.42-.26.7-.16.28.1 1.78.84 2.08.99.31.15.51.23.58.36.08.13.08.76-.16 1.44z">
+      </path>
+    </svg>
+    <span class="whatsapp-tooltip" data-i18n="whatsapp_float.tooltip">Besoin d'un renseignement ? Écrivez-nous sur
+      WhatsApp</span>
+  </a>
+
+  <!-- Pied de page -->
+  <footer class="site-footer on-dark">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3 data-i18n="footer.aboutTitle">Joysun Printing</h3>
+          <p data-i18n="footer.aboutText" style="font-size: 0.875rem;">
+            Imprimerie et atelier de personnalisation à Yaoundé, Cameroun. Impression de documents, grand format,
+            marquage textile, objets et tampons.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 data-i18n="footer.navTitle">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+            <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+            <li><a href="equipements.html" data-i18n="nav.equipment">Équipements</a></li>
+            <li><a href="realisations.html" data-i18n="nav.work">Réalisations</a></li>
+            <li><a href="devis.html" data-i18n="nav.quote">Demander un devis</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 data-i18n="footer.contactTitle">Coordonnées</h3>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <div>
+              <strong data-i18n="footer.addressLabel">Adresse :</strong><br>
+              <span data-config="address">Rond-Point Express, Yaoundé</span>
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+              </path>
+            </svg>
+            <div>
+              <strong data-i18n="footer.phoneLabel">Téléphone :</strong><br>
+              <a href="tel:+237693048881" data-config="phone-link" style="color: inherit;">+237 693 04 88 81</a>
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <div>
+              <strong data-i18n="footer.emailLabel">Email :</strong><br>
+              <span style="font-family: var(--font-family-mono); font-size: 0.8125rem;">[À RENSEIGNER]</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3 data-i18n="footer.hoursTitle">Horaires d'ouverture</h3>
+          <p style="font-size: 0.875rem; margin-bottom: 0.5rem;">
+            <strong data-i18n="footer.weekdaysLabel">Lundi - Vendredi :</strong><br>
+            <span style="font-family: var(--font-family-mono); font-size: 0.8125rem;">[À RENSEIGNER]</span>
+          </p>
+          <p style="font-size: 0.875rem; margin-bottom: 0.5rem;">
+            <strong data-i18n="footer.saturdayLabel">Samedi :</strong><br>
+            <span style="font-family: var(--font-family-mono); font-size: 0.8125rem;">[À RENSEIGNER]</span>
+          </p>
+          <p style="font-size: 0.875rem; margin-bottom: 0;">
+            <strong data-i18n="footer.sundayLabel">Dimanche :</strong><br>
+            <span style="font-family: var(--font-family-mono); font-size: 0.8125rem;">[À RENSEIGNER]</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Joysun Printing. <span data-i18n="footer.rights">Tous droits réservés.</span></p>
+        <p style="font-size: 0.75rem; color: var(--color-text-muted);" data-i18n="footer.subline">
+          Atelier d'impression et façonnage — Yaoundé, Cameroun
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts JavaScript (Ordre de dépendance strict) -->
+  <script src="./js/config.js"></script>
+  <script src="./js/lang/fr.js"></script>
+  <script src="./js/lang/en.js"></script>
+  <script src="./js/data/services.js"></script>
+  <script src="./js/data/equipment.js"></script>
+  <script src="./js/data/realisations.js"></script>
+  <script src="./js/i18n.js"></script>
+  <script src="./js/main.js"></script>
+  <script src="./js/realisations.js"></script>
+</body>
+
+</html>

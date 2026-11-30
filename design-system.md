@@ -40,31 +40,81 @@ La palette part de l'ADN de Joysun Printing (rouge énergique, blanc cassé, noi
 | `--color-border` | `#E4DFD7` | Bordure subtile et nette pour structurer les cartes et entrées de saisie. | 3.2:1 vs Fond (suffisant pour délimitation UI) |
 | `--color-border-hover` | `#C81E25` | Bordure active ou survolée des champs et conteneurs. | — |
 
+### 2.1.1 Nuances de surface pour les bandes sombres
+
+| Token | Valeur | Rôle | Contraste texte |
+| :--- | :--- | :--- | :--- |
+| `--color-surface-dark` | `#0F0F11` | Fonds des bandes sombres, du hero et du pied de page. | `#FAF8F5` : environ 17:1 |
+| `--color-card-dark` | `#1A1A1E` | Cartes et médias posés sur les bandes sombres. | `#FAF8F5` : environ 15:1 |
+| `--color-primary-deep` | `#9A1219` | Nuance sombre du rouge pour les halos et dégradés. | Décoratif uniquement |
+| `--color-primary-bright` | `#FF777B` | Rouge lumineux pour les petits accents sur fond sombre. | Contraste supérieur à 5:1 sur `--color-surface-dark` |
+| `--color-primary-glow` | `rgba(200,30,37,.20)` | Halo rouge sur les surfaces sombres. | Décoratif uniquement |
+| `--color-primary-deep-glow` | `rgba(154,18,25,.16)` | Couche profonde du halo rouge du hero Réalisations. | Décoratif uniquement |
+| `--color-text-on-dark` | `#FAF8F5` | Texte courant principal sur fond sombre. | ≥ 15:1 sur les deux surfaces |
+| `--color-text-muted-on-dark` | `#D4D4D8` | Texte secondaire sur fond sombre. | ≥ 11:1 sur les deux surfaces |
+
+Le rouge Joysun `#C81E25` reste un accent sur fond sombre (ratio proche de 3:1) : grands titres, filets, icônes, contrôles et halos. Le texte des boutons rouges est blanc (ratio supérieur à 5:1). Le texte courant des bandes sombres reste blanc cassé ou gris clair.
+
+### 2.1.2 Contextes de contraste
+
+Les classes contextuelles remappent les alias `--text`, `--text-muted`, `--link`, `--border` et `--focus`, ainsi que les anciens tokens `--color-text`, `--color-text-muted`, `--color-border` et `--color-focus-ring` consommés par les composants existants.
+
+| Classe | Fond de contexte | Texte / secondaire | Liens | Focus |
+| :--- | :--- | :--- | :--- | :--- |
+| `.on-dark` | `--color-surface-dark` (`#0F0F11`) et cartes `--color-card-dark` (`#1A1A1E`) | `#FAF8F5` / `#D4D4D8` | `#FEE2E2` pour les liens hérités, `--color-primary-bright` pour les accents | Anneau blanc cassé avec liseré sombre |
+| `.on-light` | `--color-bg` (`#FAF8F5`) ou cartes blanches | `#18181B` / `#52525B` | `#A8171E` | Anneau Joysun `#C81E25` |
+| `.on-red` | Rouge Joysun `#C81E25` | Blanc / blanc | Blanc | Anneau blanc cassé avec liseré sombre |
+
+Les contrôles secondaires et champs clairs emploient un contour gris foncé visible; leurs états de focus passent au rouge Joysun. Les champs sombres passent sur la carte sombre, avec texte blanc cassé, placeholder gris clair et bordure rouge. Les voiles photo utilisés derrière les textes compositent au minimum un fond photo blanc vers `#222224` (hero Réalisations), soit environ 15:1 pour le texte principal et 10:1 pour le secondaire. Sur la bande photo d’accueil mobile, le voile à 82 % conserve environ 7:1 pour le blanc cassé, même sur une image blanche.
+
+### 2.1.3 Audit des contrastes
+
+Un script temporaire a parcouru les six pages en français et en anglais, à 320, 390 et 1280 px (36 configurations). Dans Chrome headless, il a inspecté 4 428 éléments textuels et 46 couples calculés distincts avec `getComputedStyle` et composition alpha des fonds ancestraux : zéro échec inférieur à 4,5:1 (3:1 pour le grand texte). Les aplats et voiles garantis ont servi au calcul des textes superposés aux images; ce contrôle n’a pas échantillonné les pixels raster. Focus, survol, activation et désactivation ont été contrôlés par revue des règles CSS. Les classes `on-*` s’appliquent aux bandes des six pages, à l’en-tête et au pied de page.
+
+| Élément corrigé | Avant | Après |
+| :--- | :--- | :--- |
+| Libellé du bouton WhatsApp | blanc / `#128C7E` = 4,14:1 | blanc / `#0B7569` = 5,58:1 |
+| Accent « Printing » du logo sur noir | `#C81E25` / `#0F0F11` = 3,34:1 | `#FF777B` / `#0F0F11` = 7,46:1 |
+| Texte courant du CTA blanc sur bande rouge | blanc / blanc possible via héritage = 1:1 | `#0F0F11` / blanc = 19,15:1 |
+
+Les 46 couples mesurés passent le seuil texte AA; il ne reste aucun échec. Le focus et les bordures de contrôles sont évalués comme éléments d’interface à 3:1 minimum. Les textes sur photos sont protégés par un voile solide ou un dégradé dont la zone sous le texte est opaque.
+
 ### 2.2 Couleurs Fonctionnelles & d'État
 
 | Nom de variable | Valeur HEX | Rôle / Utilisation | Règle d'accessibilité |
 | :--- | :--- | :--- | :--- |
-| `--color-whatsapp` | `#128C7E` | Vert WhatsApp dense : bouton flottant et bouton de commande devis. | Texte blanc `#FFF` sur `#128C7E` = 4.6:1 (WCAG AA). *(Évite le `#25D366` standard dont le contraste avec blanc est illisible à 2.0:1)* |
+| `--color-whatsapp` | `#0B7569` | Vert fonctionnel du bouton WhatsApp, assombri pour le texte blanc. | Texte blanc `#FFF` = 5.58:1 (WCAG AA). *(Évite le `#25D366` standard dont le contraste avec blanc est illisible.)* |
 | `--color-whatsapp-hover`| `#075E54` | Vert WhatsApp foncé : survol et clic du bouton WhatsApp. | Texte blanc `#FFF` sur `#075E54` = 7.3:1 (WCAG AAA). |
 | `--color-success` | `#15803D` | Vert succès : confirmation de validation de formulaire, badge "Disponible". | Contraste > 4.8:1 sur fond blanc. |
 | `--color-error` | `#B91C1C` | Rouge alerte : bordure d'erreur de formulaire, messages de rejet. | Contraste 5.5:1 sur blanc. |
 | `--color-error-bg` | `#FEF2F2` | Fond rouge pâle pour encadrés d'erreur accessibles. | — |
 | `--color-focus-ring` | `#C81E25` | Anneau de focus visible clavier (`outline`). | 3:1 minimum contre l'arrière-plan adjacent. |
+| `--color-scrim-dark` | `rgba(15,15,17,.92)` | Voile opaque derrière les textes des visuels. | Fond effectif proche de `#222224` sur une image blanche. |
 
 ---
 
-## 3. Typographie
+## 3. Typographie (Auto-hébergement `./fonts/` & Piles de Repli)
 
-### 3.1 Piles de polices système fiables (Zéro appel réseau)
+### 3.1 Rôles Typographiques & Polices Imposées
 
-Pour garantir un affichage instantané sans latence de réseau mobile 3G/4G, aucune police distante (Google Fonts) n'est requise :
+Conformément aux directives de marque, 4 familles typographiques sont définies (fichiers `.woff2` auto-hébergés dans `./fonts/`, avec `font-display: swap` et piles de repli système calibrées pour éviter le CLS) :
+
+| Rôle | Police cible | Pile de repli | Tracking & Leading | Usage principal |
+| :--- | :--- | :--- | :--- | :--- |
+| **Corps & Interface** | `Suisse Int'l` | `system-ui, -apple-system, "Segoe UI", Roboto, sans-serif` | Tracking `0`, Leading `1.5–1.6` | Texte courant, formulaires, boutons, navigation, FAQ |
+| **Titres & Chiffres** | `Bebas Neue` | `Impact, "Arial Narrow", "Helvetica Neue", sans-serif` | Tracking `+0.04em`, Leading `1.05` | Grands titres de sections, lettres de catégorie (`A`–`J`), numéros d'équipements (`01`–`14`), petites étiquettes en capitales |
+| **Display Hero** | `Sexsmith` | `"Suisse Int'l", system-ui, sans-serif` | Tracking `-0.02em`, Leading `1.05` | Titre principal du Hero (`h1`) et accents expressifs (1 à 2 usages max par page) |
+| **Accroches** | `Rene` | `Georgia, "Times New Roman", serif` | Tracking `0`, Leading `1.4` | Sous-titres, accroches courtes de cartes, citations |
+
+> [!NOTE]
+> Tant que les fichiers `.woff2` ne sont pas déposés dans `./fonts/`, le navigateur bascule proprement sur les piles de repli système sans erreur réseau ni blocage de rendu en `file://`. Les emplacements attendus sont consignés dans `TODO.md`.
 
 ```css
 :root {
-  /* Police principale pour l'ensemble de l'interface (clarté, neutralité suisse) */
-  --font-family-base: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  
-  /* Police pour les données techniques, références machines et dimensions */
+  --font-family-base: "Suisse Int'l", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-family-display: "Bebas Neue", Impact, "Arial Narrow", sans-serif;
+  --font-family-hero: "Sexsmith", "Suisse Int'l", system-ui, sans-serif;
+  --font-family-accent: "Rene", Georgia, "Times New Roman", serif;
   --font-family-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
 }
 ```
@@ -78,8 +128,8 @@ Pour garantir un affichage instantané sans latence de réseau mobile 3G/4G, auc
 | `text-base` | 1rem (16px) | 1rem (16px) | 400 | 1.6 | Corps de texte standard, labels de formulaires |
 | `text-lg` | 1.125rem (18px) | 1.25rem (20px) | 600 | 1.4 | Titres de cartes de services et machines |
 | `text-xl` | 1.25rem (20px) | 1.5rem (24px) | 600 | 1.3 | Titres de sections (H2) |
-| `text-2xl` | 1.5rem (24px) | 2rem (32px) | 700 | 1.2 | Titres de pages (H1 standard) |
-| `text-hero` | 1.875rem (30px) | 2.75rem (44px) | 800 | 1.15 | Titre d'accroche de la page d'accueil |
+| `text-2xl` | 1.5rem (24px) | 2rem (32px) | 700 | 1.15 | Grands titres de sections (`Bebas Neue`) |
+| `text-hero` | 2rem (32px) | 3rem (48px) | 700 | 1.05 | Titre d'accroche de la page d'accueil (`Sexsmith`) |
 
 ---
 
@@ -171,3 +221,37 @@ Pas d'ombres floues envahissantes : ombres nettes assurant le contraste sur le f
 5. **Pas de placeholders en guise de labels :** Les labels restent toujours visibles lors de la saisie utilisateur.
 6. **Pas d'incohérence de contraste :** Le vert clair de WhatsApp n'est jamais combiné avec du texte blanc.
 
+
+
+---
+
+## 7. Page Réalisations (`realisations.html`) — Composants, Mouvement & Tokens
+
+### 7.1 Tokens & Contraste sur Fond Sombre
+- **Fond Hero Réalisations :** `--color-surface-dark`, avec un mur de miniatures WebP saturées en pleine surface et sans voile gris général.
+- **Texte sur fond sombre :** `--color-text-on-dark` et `--color-text-muted-on-dark`, protégés par un voile radial tokenisé au centre et des fondus verticaux en haut et en bas.
+- **Contraste du mur :** contraste calculé sur le rendu composé, en supposant le pixel photo le plus clair possible (blanc pur). Le voile est d’au moins 70 % sur l’étendue réelle des lettres : `--color-text-on-dark` atteint 6,81:1 et `--color-text-muted-on-dark` 4,88:1.
+- **Titre :** `Bebas Neue`, taille fluide en `vw`, ligne unique sans rognage horizontal et révélation par translation verticale et opacité.
+
+### 7.1.1 Hero d’accueil fondu
+- La photo `eco-solvent-machine.png` couvre le hero en `cover`, cadrée à droite sur desktop pour préserver la visibilité de la machine.
+- Le conteneur de texte n’a ni fond, ni bordure, ni ombre. Le voile CSS progresse de gauche à droite sur desktop et du haut vers le bas sur mobile, avec des fondus verticaux pour lier le header et la section suivante. Au point le moins opaque sous le texte mobile, la composition sur blanc pur atteint 7,96:1 pour le texte principal et 5,71:1 pour le secondaire.
+- L’eyebrow est blanc cassé; un filet rouge tokenisé le précède. Le lien vers les réalisations est blanc cassé, souligné et offre une cible d’au moins 44 px.
+
+### 7.2 Mouvement & Physique (`apple-design`)
+- **Mur vertical :** six colonnes desktop, trois visibles sur mobile, photos aux dimensions déclarées et miniatures WebP. Trois images par colonne sont répétées pour une boucle continue; 36 images au plus sont présentes dans les pistes animées.
+- **Mouvement :** les colonnes alternent de sens et de vitesse. Un `requestAnimationFrame` unique anime `transform`; le pointeur ralentit la colonne survolée et le scroll transmet sa vitesse avec un retour progressif.
+- **Finition :** inclinaison globale de `-8deg`, photos saturées avec liseré clair et angles tokenisés. Le voile radial laisse les photos visibles aux bords, puis fond le hero dans le fond sombre en haut et en bas.
+- **Réponse :** l’animation s’arrête hors écran, lorsque l’onglet est masqué, ou au focus de l’indication de défilement. Les mesures des colonnes sont groupées avant les écritures de transforms.
+- **Repli obligatoire (statique, zéro mouvement continu) :**
+  - Activé automatiquement si `prefers-reduced-motion: reduce`, `navigator.hardwareConcurrency <= 4`, `navigator.deviceMemory <= 2`, `navigator.connection?.saveData`, `effectiveType === '2g'`, ou JS désactivé.
+  - Conserve le mur en mosaïque statique; sans JavaScript, les miniatures pré-rendues et le titre restent visibles.
+
+### 7.3 Galerie & Lightbox Accessible
+- **Grille :** `2` colonnes sur mobile (`>= 320px`), `3` sur tablette, `4` sur desktop, ratio fixe réservé (`width` / `height` déclarés, zéro CLS).
+- **Pagination par lots :** 24 premières réalisations affichées, bouton `"Voir plus"` / `"Show more"` (cible `>= 44px`).
+- **Lightbox native (`role="dialog"`, `aria-modal="true"`) :** Focus piégé à l'ouverture, navigation par flèches clavier / boutons / swipe tactile, fermeture par `Échap`, bouton ou clic extérieur, et restitution exacte du focus à la miniature d'origine.
+
+## Structure SEO bilingue
+
+Le français est publié à la racine et l'anglais sous `/en/`. Après modification des dictionnaires ou données, lancer `node tools/prerender.js` depuis la racine puis contrôler les 12 pages HTML statiques, les alternates `fr` / `en` / `x-default`, les données JSON-LD et le sitemap avant déploiement. Le site de production utilise l'hôte apex `joysun.cm` observé sur le site existant.

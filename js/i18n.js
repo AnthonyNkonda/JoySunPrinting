@@ -17,13 +17,6 @@
       // Ignorer les erreurs de quota ou de contexte sandboxé
     }
 
-    // Détection via le navigateur
-    if (navigator && navigator.language) {
-      const browserLang = navigator.language.toLowerCase();
-      if (browserLang.startsWith("en")) {
-        return "en";
-      }
-    }
     return "fr";
   }
 
@@ -105,15 +98,7 @@
     });
 
     // Mise à jour des boutons du sélecteur de langue
-    const langBtns = document.querySelectorAll(".lang-btn");
-    langBtns.forEach(btn => {
-      const btnLang = btn.getAttribute("data-lang");
-      const isActive = btnLang === currentLang;
-      btn.classList.toggle("active", isActive);
-      btn.setAttribute("aria-pressed", isActive ? "true" : "false");
-    });
-
-    // Événement pour rafraîchir les sections de données dynamiques (cartes de services, équipements)
+    // Static language links handle navigation; languageChanged remains an enhancement hook.
     window.dispatchEvent(new CustomEvent("languageChanged", { detail: { lang: currentLang } }));
   }
 
@@ -130,16 +115,6 @@
     currentLang = getSavedLanguage();
     updateDOM();
 
-    // Attachement des écouteurs sur les boutons de changement de langue
-    document.addEventListener("click", function(e) {
-      const langBtn = e.target.closest(".lang-btn");
-      if (langBtn) {
-        const lang = langBtn.getAttribute("data-lang");
-        if (lang) {
-          setLanguage(lang);
-        }
-      }
-    });
   }
 
   // Exposition globale

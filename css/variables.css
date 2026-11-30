@@ -15,6 +15,7 @@
   --color-bg: #FAF8F5;
   --color-surface: #FFFFFF;
   --color-surface-alt: #F4EFEA;
+  --color-header-glass: rgba(255, 255, 255, 0.86);
 
   /* Typographie & Contrastes (Noir profond & Gris neutres) */
   --color-text: #18181B;
@@ -22,8 +23,22 @@
   --color-border: #E4DFD7;
   --color-border-hover: #C81E25;
 
+  /* ---- DARK MODE TOKENS (surfaces sombres, passe esthétique) ---- */
+  --color-surface-dark: #0F0F11;         /* Fond noir profond — section dark */
+  --color-card-dark: #1A1A1E;            /* Cartes sur fond dark */
+  --color-primary-deep: #9A1219;         /* Rouge sombre pour halos/gradients */
+  --color-primary-bright: #FF777B;       /* Rouge lumineux réservé aux accents sur fond sombre */
+  --color-primary-glow: rgba(200,30,37,0.20); /* Halo rouge doux */
+  --color-primary-deep-glow: rgba(154,18,25,.16); /* Halo rouge profond */
+  --color-scrim-dark: rgba(15,15,17,.92); /* Voile opaque pour texte superposé aux photos */
+  --color-text-on-dark: #FAF8F5;         /* Texte clair sur dark  15.8:1 */
+  --color-text-muted-on-dark: #D4D4D8;   /* Texte secondaire lisible sur fond sombre */
+  --color-border-dark: rgba(255,255,255,0.08); /* Séparateur discret */
+  --color-header-dark: rgba(15,15,17,0.90); /* Header dark glass */
+  --color-primary-marquee: rgba(200,30,37,0.12); /* Fond marquee */
+
   /* WhatsApp Accessible (Vert dense avec texte blanc > 4.6:1) */
-  --color-whatsapp: #128C7E;
+  --color-whatsapp: #0B7569;
   --color-whatsapp-hover: #075E54;
   --color-whatsapp-active: #04433C;
 
@@ -34,8 +49,19 @@
   --color-error-bg: #FEF2F2;
   --color-focus-ring: #C81E25;
 
-  /* --- TYPOGRAPHIE SYSTÈME (Zéro appel réseau) --- */
-  --font-family-base: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  /* Alias contextuels utilisés par les composants dans chaque surface */
+  --text: #18181B;
+  --text-muted: #52525B;
+  --link: #A8171E;
+  --border: #E4DFD7;
+  --focus: #C81E25;
+
+  /* --- TYPOGRAPHIE AUTO-HÉBERGÉE & REPLI SYSTÈME (Zéro appel réseau) --- */
+  /* Décommenter les @font-face ci-dessous dès le dépôt des fichiers .woff2 dans ./fonts/ */
+  --font-family-base: "Suisse Int'l", "Suisse Intl", "Suisse Fallback", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-family-display: "Bebas Neue", "Bebas Fallback", Impact, "Arial Narrow", "Helvetica Neue", sans-serif;
+  --font-family-hero: "Sexsmith", "Suisse Int'l", system-ui, -apple-system, sans-serif;
+  --font-family-accent: "Rene", Georgia, "Times New Roman", serif;
   --font-family-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
 
   /* Tailles de texte */
@@ -85,6 +111,13 @@
   /* Transitions */
   --transition-fast: 150ms ease;
   --transition-normal: 250ms ease;
+  --transition-spring: 380ms cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* --- TYPOGRAPHIE EXPRESSIVE --- */
+  --font-size-display: clamp(3rem, 7vw, 6rem);    /* Bebas grands titres */
+  --font-size-display-sm: clamp(2rem, 4.5vw, 3.5rem);
+  --font-size-watermark: clamp(8rem, 20vw, 18rem); /* Filigrane décoratif */
+  --space-section: clamp(4rem, 9vw, 8rem);
 }
 
 @media (min-width: 768px) {

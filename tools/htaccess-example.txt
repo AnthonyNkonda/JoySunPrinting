@@ -1,0 +1,4 @@
+﻿# Example Apache redirects. Merge into the host's existing configuration.
+RewriteEngine On
+RewriteRule ^$ /index.html [R=301,L]
+RewriteRule ^(services|equipements|realisations|devis|contact)/?$ /$1.html [R=301,L]
