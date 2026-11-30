@@ -6,7 +6,7 @@
 window.SERVICES_DATA = [
   {
     id: "A",
-    mainImage: "./images/machines/a3-ricoh-printer.png",
+    mainImage: "./images/machines/a3-ricoh-printer.webp",
     thumbs: ["./images/machines/a4-ricoh-printer.svg"],
     icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>`,
     title: {
@@ -46,8 +46,8 @@ window.SERVICES_DATA = [
   },
   {
     id: "B",
-    mainImage: "./images/machines/eco-solvent-machine.png",
-    thumbs: ["./images/machines/plotter-machine.png"],
+    mainImage: "./images/machines/eco-solvent-machine.webp",
+    thumbs: ["./images/machines/plotter-machine.webp"],
     icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>`,
     title: {
       fr: "Publicité grand format et signalétique",
@@ -86,8 +86,8 @@ window.SERVICES_DATA = [
   },
   {
     id: "C",
-    mainImage: "./images/machines/plotter-machine.png",
-    thumbs: ["./images/machines/eco-solvent-machine.png"],
+    mainImage: "./images/machines/plotter-machine.webp",
+    thumbs: ["./images/machines/eco-solvent-machine.webp"],
     icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>`,
     title: {
       fr: "Production d'autocollants et d'étiquettes",
@@ -126,8 +126,8 @@ window.SERVICES_DATA = [
   },
   {
     id: "D",
-    mainImage: "./images/machines/dtf-machine.png",
-    thumbs: ["./images/machines/hydraulic-heat-press.png"],
+    mainImage: "./images/machines/dtf-machine.webp",
+    thumbs: ["./images/machines/hydraulic-heat-press.webp"],
     icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"></path></svg>`,
     title: {
       fr: "Personnalisation textile DTF",
@@ -164,7 +164,7 @@ window.SERVICES_DATA = [
   },
   {
     id: "E",
-    mainImage: "./images/machines/uv-dtf-machine.png",
+    mainImage: "./images/machines/uv-dtf-machine.webp",
     thumbs: [],
     icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>`,
     title: {
@@ -202,8 +202,8 @@ window.SERVICES_DATA = [
   },
   {
     id: "F",
-    mainImage: "./images/machines/epson-sublimation-printer.png",
-    thumbs: ["./images/machines/hydraulic-heat-press.png"],
+    mainImage: "./images/machines/epson-sublimation-printer.webp",
+    thumbs: ["./images/machines/hydraulic-heat-press.webp"],
     icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>`,
     title: {
       fr: "Sublimation et cadeaux personnalisés",
@@ -240,8 +240,8 @@ window.SERVICES_DATA = [
   },
   {
     id: "G",
-    mainImage: "./images/machines/a4-laminating-machine.png",
-    thumbs: ["./images/machines/large-laminating-machine.png"],
+    mainImage: "./images/machines/a4-laminating-machine.webp",
+    thumbs: ["./images/machines/large-laminating-machine.webp"],
     icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><path d="M3 9h18M9 21V9"></path></svg>`,
     title: {
       fr: "Plastification et protection de documents",
@@ -278,8 +278,8 @@ window.SERVICES_DATA = [
   },
   {
     id: "H",
-    mainImage: "./images/machines/square-badge-press.png",
-    thumbs: ["./images/machines/pvc-card-cutter-octagonal.png"],
+    mainImage: "./images/machines/square-badge-press.webp",
+    thumbs: ["./images/machines/pvc-card-cutter-octagonal.webp"],
     icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>`,
     title: {
       fr: "Badges, cartes PVC et identification",
@@ -354,7 +354,7 @@ window.SERVICES_DATA = [
   },
   {
     id: "J",
-    mainImage: "./images/machines/embroidery-machine.png",
+    mainImage: "./images/machines/embroidery-machine.webp",
     thumbs: [],
     icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>`,
     title: {

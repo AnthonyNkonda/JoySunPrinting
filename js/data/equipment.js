@@ -11,7 +11,7 @@ window.EQUIPMENT_DATA = [
       en: "PVC card cutter (octagonal shape)"
     },
     quantity: 1,
-    image: "./images/machines/pvc-card-cutter-octagonal.png",
+    image: "./images/machines/pvc-card-cutter-octagonal.webp",
     family: {
       fr: "Badges, cartes & finition",
       en: "Badges, cards & finishing"
@@ -36,7 +36,7 @@ window.EQUIPMENT_DATA = [
       en: "Square badge press machine"
     },
     quantity: 1,
-    image: "./images/machines/square-badge-press.png",
+    image: "./images/machines/square-badge-press.webp",
     family: {
       fr: "Badges, cartes & finition",
       en: "Badges, cards & finishing"
@@ -61,7 +61,7 @@ window.EQUIPMENT_DATA = [
       en: "A4 laminating machines"
     },
     quantity: 6,
-    image: "./images/machines/a4-laminating-machine.png",
+    image: "./images/machines/a4-laminating-machine.webp",
     family: {
       fr: "Finition & plastification",
       en: "Finishing & lamination"
@@ -86,7 +86,7 @@ window.EQUIPMENT_DATA = [
       en: "Plotter machine"
     },
     quantity: 1,
-    image: "./images/machines/plotter-machine.png",
+    image: "./images/machines/plotter-machine.webp",
     family: {
       fr: "Grand format & découpe",
       en: "Large format & cutting"
@@ -111,7 +111,7 @@ window.EQUIPMENT_DATA = [
       en: "Large laminating machine"
     },
     quantity: 1,
-    image: "./images/machines/large-laminating-machine.png",
+    image: "./images/machines/large-laminating-machine.webp",
     family: {
       fr: "Finition & plastification",
       en: "Finishing & lamination"
@@ -161,7 +161,7 @@ window.EQUIPMENT_DATA = [
       en: "A3 Ricoh printer"
     },
     quantity: 1,
-    image: "./images/machines/a3-ricoh-printer.png",
+    image: "./images/machines/a3-ricoh-printer.webp",
     family: {
       fr: "Impression numérique documentaire",
       en: "Digital document printing"
@@ -186,7 +186,7 @@ window.EQUIPMENT_DATA = [
       en: "Epson sublimation printer"
     },
     quantity: 1,
-    image: "./images/machines/epson-sublimation-printer.png",
+    image: "./images/machines/epson-sublimation-printer.webp",
     family: {
       fr: "Impression & personnalisation textile",
       en: "Textile printing & customisation"
@@ -211,7 +211,7 @@ window.EQUIPMENT_DATA = [
       en: "Eco-solvent machine (banner and sticker printing)"
     },
     quantity: 1,
-    image: "./images/machines/eco-solvent-machine.png",
+    image: "./images/machines/eco-solvent-machine.webp",
     family: {
       fr: "Grand format & découpe",
       en: "Large format & cutting"
@@ -236,7 +236,7 @@ window.EQUIPMENT_DATA = [
       en: "DTF machine"
     },
     quantity: 1,
-    image: "./images/machines/dtf-machine.png",
+    image: "./images/machines/dtf-machine.webp",
     family: {
       fr: "Impression & personnalisation textile",
       en: "Textile printing & customisation"
@@ -286,7 +286,7 @@ window.EQUIPMENT_DATA = [
       en: "UV DTF machine"
     },
     quantity: 1,
-    image: "./images/machines/uv-dtf-machine.png",
+    image: "./images/machines/uv-dtf-machine.webp",
     family: {
       fr: "Objets & marquage spécial",
       en: "Promotional objects & branding"
@@ -311,7 +311,7 @@ window.EQUIPMENT_DATA = [
       en: "Automatic hydraulic heat press"
     },
     quantity: 1,
-    image: "./images/machines/hydraulic-heat-press.png",
+    image: "./images/machines/hydraulic-heat-press.webp",
     family: {
       fr: "Impression & personnalisation textile",
       en: "Textile printing & customisation"
@@ -336,7 +336,7 @@ window.EQUIPMENT_DATA = [
       en: "Embroidery machine"
     },
     quantity: 1,
-    image: "./images/machines/embroidery-machine.png",
+    image: "./images/machines/embroidery-machine.webp",
     family: {
       fr: "Impression & personnalisation textile",
       en: "Textile printing & customisation"
