@@ -97,8 +97,13 @@
       }
     });
 
-    // Mise à jour des boutons du sélecteur de langue
-    // Static language links handle navigation; languageChanged remains an enhancement hook.
+    // Mettre à jour l'état du sélecteur après chaque changement de langue.
+    document.querySelectorAll(".lang-btn").forEach(btn => {
+      const active = btn.getAttribute("data-lang") === currentLang;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+
     window.dispatchEvent(new CustomEvent("languageChanged", { detail: { lang: currentLang } }));
   }
 
@@ -114,6 +119,13 @@
   function init() {
     currentLang = getSavedLanguage();
     updateDOM();
+
+    document.addEventListener("click", function(event) {
+      const button = event.target.closest(".lang-btn");
+      if (!button) return;
+      const lang = button.getAttribute("data-lang");
+      if (lang === "fr" || lang === "en") setLanguage(lang);
+    });
 
   }
 
