@@ -108,22 +108,6 @@ window.REALISATIONS_DATA = [
     "height": 480
   },
   {
-    "id": 14,
-    "original": "./images/realisation/medium/realisation-14.webp",
-    "thumb": "./images/realisation/medium/realisation-14.webp",
-    "medium": "./images/realisation/medium/realisation-14.webp",
-    "width": 360,
-    "height": 480
-  },
-  {
-    "id": 15,
-    "original": "./images/realisation/medium/realisation-15.webp",
-    "thumb": "./images/realisation/medium/realisation-15.webp",
-    "medium": "./images/realisation/medium/realisation-15.webp",
-    "width": 360,
-    "height": 480
-  },
-  {
     "id": 16,
     "original": "./images/realisation/medium/realisation-16.webp",
     "thumb": "./images/realisation/medium/realisation-16.webp",
@@ -212,14 +196,6 @@ window.REALISATIONS_DATA = [
     "height": 480
   },
   {
-    "id": 27,
-    "original": "./images/realisation/medium/realisation-27.webp",
-    "thumb": "./images/realisation/medium/realisation-27.webp",
-    "medium": "./images/realisation/medium/realisation-27.webp",
-    "width": 360,
-    "height": 480
-  },
-  {
     "id": 28,
     "original": "./images/realisation/medium/realisation-28.webp",
     "thumb": "./images/realisation/medium/realisation-28.webp",
@@ -240,14 +216,6 @@ window.REALISATIONS_DATA = [
     "original": "./images/realisation/medium/realisation-30.webp",
     "thumb": "./images/realisation/medium/realisation-30.webp",
     "medium": "./images/realisation/medium/realisation-30.webp",
-    "width": 360,
-    "height": 480
-  },
-  {
-    "id": 31,
-    "original": "./images/realisation/medium/realisation-31.webp",
-    "thumb": "./images/realisation/medium/realisation-31.webp",
-    "medium": "./images/realisation/medium/realisation-31.webp",
     "width": 360,
     "height": 480
   },
@@ -281,14 +249,6 @@ window.REALISATIONS_DATA = [
     "thumb": "./images/realisation/medium/realisation-35.webp",
     "medium": "./images/realisation/medium/realisation-35.webp",
     "width": 360,
-    "height": 480
-  },
-  {
-    "id": 36,
-    "original": "./images/realisation/medium/realisation-36.webp",
-    "thumb": "./images/realisation/medium/realisation-36.webp",
-    "medium": "./images/realisation/medium/realisation-36.webp",
-    "width": 270,
     "height": 480
   },
   {
