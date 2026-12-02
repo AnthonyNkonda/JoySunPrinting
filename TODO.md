@@ -4,27 +4,15 @@ Ce document recense les ressources et informations restant à fournir pour la mi
 
 ---
 
-## 1. Polices Auto-Hébergées (`./fonts/`)
-Aucun fichier de police n'étant présent dans `./fonts/`, le site utilise les piles de repli système (`size-adjust`) sans erreur réseau. À déposer en `.woff2` (ou `.otf`/`.ttf` convertis), puis décommenter les `@font-face` et les 2 `<link rel="preload">` du Hero (`Sexsmith` et `Suisse Int'l`) :
-- [ ] `./fonts/suisse-intl.woff2` — Texte courant, interface, formulaires, boutons (vérifier accents : `é, è, ç, œ`)
-- [ ] `./fonts/bebas-neue.woff2` — Grands titres de sections, lettres de catégorie `A`–`J`, chiffres (vérifier accents : `É, È, Ç`)
-- [ ] `./fonts/sexsmith.woff2` — Titre principal du Hero (`h1`) et accents expressifs (vérifier accents : `é, è, ç, œ`)
-- [ ] `./fonts/rene.woff2` — Sous-titres, accroches courtes (vérifier accents : `é, è, ç, œ`)
+## 1. Montserrat font files
+
+The Montserrat archive supplied by the client contains the variable TTF and SIL OFL license. The site uses the extracted local variable font at `font/Montserrat-Variable.ttf`; no runtime font requests leave the site. The original archive is retained. The archive does not include the requested latin/latin-ext WOFF2 subsets; convert and subset the variable font if WOFF2 delivery is required.
+
+## 2. Photographies d'Équipements (`./images/machines/`)
 
 ---
 
-## 2. Identité Visuelle & Logo Officiel (`./images/brand/`)
-- [ ] **Logo officiel de Joysun Printing :** Non téléchargeable depuis `joysun.cm` lors de l'indexation. Fournir le fichier SVG ou PNG haute résolution dans `./images/brand/` pour remplacer le monogramme actuel.
-
----
-
-## 3. Photographies d'Équipements (`./images/machines/`)
-- [ ] **06 — Stamp-making machine :** Remplacé par illustration SVG neutre (`stamp-making-machine.svg`). Fournir une photographie réelle.
-- [ ] **11 — A4 Ricoh printer :** Remplacé par illustration SVG neutre (`a4-ricoh-printer.svg`). Fournir une photographie réelle.
-
----
-
-## 4. Coordonnées Restant à Confirmer (`/js/config.js`)
+## 3. Coordonnées Restant à Confirmer (`/js/config.js`)
 Déjà repris depuis `https://joysun.cm/` :
 - **Téléphone / WhatsApp :** `+237 693 04 88 81` (`237693048881`)
 - **Adresse :** `Rond-Point Express, Yaoundé`
@@ -32,7 +20,7 @@ Déjà repris depuis `https://joysun.cm/` :
 Restant en `[À RENSEIGNER]` (absents ou non confirmés sur `joysun.cm`) :
 - [ ] **Téléphone secondaire :** À confirmer (non affiché sur `joysun.cm`).
 - [ ] **Adresse e-mail officielle :** Fournir une adresse sur le domaine `@joysun.cm` (l'adresse `info@cirronyx.com` trouvée sur `joysun.cm` n'a pas été affichée car hors domaine).
-- [ ] **Horaires d'ouverture :** Lundi-Vendredi, Samedi, Dimanche.
+
 - [ ] **Réseaux sociaux :** URLs officielles Facebook, Instagram, TikTok.
 
 ---

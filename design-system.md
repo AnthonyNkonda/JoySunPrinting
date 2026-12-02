@@ -93,45 +93,19 @@ Les 46 couples mesurés passent le seuil texte AA; il ne reste aucun échec. Le 
 
 ---
 
-## 3. Typographie (Auto-hébergement `./fonts/` & Piles de Repli)
+## 3. Typography
 
-### 3.1 Rôles Typographiques & Polices Imposées
+The site uses one locally hosted variable Montserrat family (`font/Montserrat-Variable.ttf`, weights 100-900, SIL OFL). The supplied archive contains TTF rather than the requested WOFF2 latin/latin-ext subsets. `font-display: swap` is used, and the single local file is preloaded on the home page. Arial is the local fallback face with metric overrides calculated from the Montserrat and Arial font tables: size-adjust 99.7%, ascent 96.8%, descent 25.1%, line-gap 0%.
 
-Conformément aux directives de marque, 4 familles typographiques sont définies (fichiers `.woff2` auto-hébergés dans `./fonts/`, avec `font-display: swap` et piles de repli système calibrées pour éviter le CLS) :
+Weight tokens: regular 400, medium 500, semibold 600, bold 700, extra-bold 800, black 900. Page and hero H1 use 800-900; section H2 800; card H3 700; eyebrows 700 uppercase with 0.12em tracking; body text 400 with 1.6 line-height; navigation and buttons 600. Large headings use tight leading and negative tracking. Headings wrap at word boundaries, keep visible overflow for accents, and use responsive `clamp()` sizing. Numeric quantities use weight 700 and tabular numerals.
 
-| Rôle | Police cible | Pile de repli | Tracking & Leading | Usage principal |
-| :--- | :--- | :--- | :--- | :--- |
-| **Corps & Interface** | `Suisse Int'l` | `system-ui, -apple-system, "Segoe UI", Roboto, sans-serif` | Tracking `0`, Leading `1.5–1.6` | Texte courant, formulaires, boutons, navigation, FAQ |
-| **Titres & Chiffres** | `Bebas Neue` | `Impact, "Arial Narrow", "Helvetica Neue", sans-serif` | Tracking `+0.04em`, Leading `1.05` | Grands titres de sections, lettres de catégorie (`A`–`J`), numéros d'équipements (`01`–`14`), petites étiquettes en capitales |
-| **Display Hero** | `Sexsmith` | `"Suisse Int'l", system-ui, sans-serif` | Tracking `-0.02em`, Leading `1.05` | Titre principal du Hero (`h1`) et accents expressifs (1 à 2 usages max par page) |
-| **Accroches** | `Rene` | `Georgia, "Times New Roman", serif` | Tracking `0`, Leading `1.4` | Sous-titres, accroches courtes de cartes, citations |
+The hero choreography uses transform and opacity, finishes within 800ms, and is enabled only when reduced motion is off and the device is not classified as low power. Without JavaScript or with reduced motion, content and collage remain visible and static. The work gallery title uses responsive sizing and normal word wrapping on narrow screens.
 
-> [!NOTE]
-> Tant que les fichiers `.woff2` ne sont pas déposés dans `./fonts/`, le navigateur bascule proprement sur les piles de repli système sans erreur réseau ni blocage de rendu en `file://`. Les emplacements attendus sont consignés dans `TODO.md`.
+## 3.1 Logo Joysun Printing
 
-```css
-:root {
-  --font-family-base: "Suisse Int'l", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-family-display: "Bebas Neue", Impact, "Arial Narrow", sans-serif;
-  --font-family-hero: "Sexsmith", "Suisse Int'l", system-ui, sans-serif;
-  --font-family-accent: "Rene", Georgia, "Times New Roman", serif;
-  --font-family-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
-}
-```
+The approved mark is `images/brand/logo.webp` (1000 × 1000 px, white artwork on a transparent background). Keep the supplied file unchanged. In the dark header, show it at 36 × 36 px beside the “Joysun Printing” wordmark, set in Montserrat 800; the wordmark keeps its two-tone treatment and a visible gap between the words. The link remains at least 44 px high and points to the active language home page.
 
-### 3.2 Échelle Typographique Modulaire (Mobile First)
-
-| Échelon | Taille Mobile | Taille Desktop (>= 768px) | Graisse | Hauteur de ligne | Usage |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| `text-xs` | 0.75rem (12px) | 0.75rem (12px) | 500 | 1.4 | Badges, mentions légales, tags techniques |
-| `text-sm` | 0.875rem (14px) | 0.875rem (14px) | 400 / 500 | 1.5 | Métadonnées, aide de formulaire, légendes |
-| `text-base` | 1rem (16px) | 1rem (16px) | 400 | 1.6 | Corps de texte standard, labels de formulaires |
-| `text-lg` | 1.125rem (18px) | 1.25rem (20px) | 600 | 1.4 | Titres de cartes de services et machines |
-| `text-xl` | 1.25rem (20px) | 1.5rem (24px) | 600 | 1.3 | Titres de sections (H2) |
-| `text-2xl` | 1.5rem (24px) | 2rem (32px) | 700 | 1.15 | Grands titres de sections (`Bebas Neue`) |
-| `text-hero` | 2rem (32px) | 3rem (48px) | 700 | 1.05 | Titre d'accroche de la page d'accueil (`Sexsmith`) |
-
----
+The white mark is legible on dark surfaces. On light surfaces, place it on a subtle Joysun red circular backing (`--color-primary`) so it does not disappear. Do not put the unbacked white mark on a light background. Generated local icons are `images/brand/favicon-32.png` (32 × 32), `apple-touch-icon.png` (180 × 180), `icon-192.png` (192 × 192), and `icon-512.png` (512 × 512); each uses the supplied white mark on a Joysun red field.
 
 ## 4. Espacements, Rayons & Élévations
 
@@ -231,7 +205,7 @@ Pas d'ombres floues envahissantes : ombres nettes assurant le contraste sur le f
 - **Fond Hero Réalisations :** `--color-surface-dark`, avec un mur de miniatures WebP saturées en pleine surface et sans voile gris général.
 - **Texte sur fond sombre :** `--color-text-on-dark` et `--color-text-muted-on-dark`, protégés par un voile radial tokenisé au centre et des fondus verticaux en haut et en bas.
 - **Contraste du mur :** contraste calculé sur le rendu composé, en supposant le pixel photo le plus clair possible (blanc pur). Le voile est d’au moins 70 % sur l’étendue réelle des lettres : `--color-text-on-dark` atteint 6,81:1 et `--color-text-muted-on-dark` 4,88:1.
-- **Titre :** `Bebas Neue`, taille fluide en `vw`, ligne unique sans rognage horizontal et révélation par translation verticale et opacité.
+- **Titre :** Montserrat 900, taille fluide, mots jamais coupes, revelation limitee a transform et opacite.
 
 ### 7.1.1 Hero d’accueil fondu
 - La photo `eco-solvent-machine.png` couvre le hero en `cover`, cadrée à droite sur desktop pour préserver la visibilité de la machine.

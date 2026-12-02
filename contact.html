@@ -3,6 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/brand/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="./images/brand/icon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="./images/brand/icon-512.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./images/brand/apple-touch-icon.png">
   <title data-i18n="meta.contactTitle">Contact & Localisation à Yaoundé — Joysun Printing</title>
   <meta name="description" content="Coordonnées, horaires d'ouverture et localisation de l'atelier Joysun Printing à Yaoundé, Cameroun." data-i18n-meta="meta.contactDescription">
   
@@ -28,7 +32,9 @@
     "name": "Joysun Printing",
     "description": "Coordonnées, horaires d'ouverture et localisation de l'atelier Joysun Printing à Yaoundé.",
     "url": "https://joysun.cm/contact.html",
+    "logo": "https://joysun.cm/images/brand/logo.webp",
     "telephone": "+237693048881",
+    "email": "info@cirronyx.com",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Rond-Point Express",
@@ -55,7 +61,7 @@
   <header class="site-header on-dark">
     <div class="container">
       <a href="index.html" class="site-logo" aria-label="Joysun Printing Accueil" data-i18n-aria-label="nav.logoAria">
-        <span class="site-logo-mark" aria-hidden="true">J</span>
+        <img class="site-logo-mark" src="./images/brand/logo.webp" width="36" height="36" alt="" aria-hidden="true">
         <span class="site-logo-text">Joysun<span>Printing</span></span>
       </a>
 
@@ -64,7 +70,6 @@
         <a href="services.html" class="nav-link" data-i18n="nav.services">Services</a>
         <a href="equipements.html" class="nav-link" data-i18n="nav.equipment">Équipements</a>
         <a href="realisations.html" class="nav-link" data-i18n="nav.work">Réalisations</a>
-        <a href="devis.html" class="nav-link" data-i18n="nav.quote">Demander un devis</a>
         <a href="contact.html" class="nav-link active" data-i18n="nav.contact" aria-current="page">Contact</a>
       </nav>
 
@@ -74,7 +79,7 @@
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
         </div>
 
-        <a href="devis.html" class="btn btn-primary btn-sm" data-i18n="nav.quoteBtn">Devis rapide</a>
+        <a href="devis.html" class="btn btn-sm header-quote-cta"><span class="header-quote-label-full" data-i18n="nav.quoteBtn">Devis rapide</span><span class="header-quote-label-short" data-i18n="nav.quoteShort">Devis</span></a>
 
         <button type="button" class="mobile-nav-toggle" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Ouvrir le menu de navigation" data-i18n-aria-label="nav.menuOpen">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -91,10 +96,13 @@
       <a href="services.html" class="nav-link" data-i18n="nav.services">Services</a>
       <a href="equipements.html" class="nav-link" data-i18n="nav.equipment">Équipements</a>
       <a href="realisations.html" class="nav-link" data-i18n="nav.work">Réalisations</a>
-      <a href="devis.html" class="nav-link" data-i18n="nav.quote">Demander un devis</a>
       <a href="contact.html" class="nav-link active" data-i18n="nav.contact" aria-current="page">Contact</a>
-      <div style="margin-top: auto; padding-top: 1rem;">
-        <a href="devis.html" class="btn btn-primary btn-full" data-i18n="nav.quote">Demander un devis</a>
+      <div class="mobile-drawer-footer">
+        <a href="devis.html" class="btn btn-full drawer-quote-cta" data-i18n="nav.quote">Demander un devis</a>
+        <div class="lang-selector" role="group" aria-label="Sélecteur de langue" data-i18n-aria-label="nav.langToggle">
+          <button type="button" class="lang-btn active" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
       </div>
     </div>
   </header>
@@ -167,11 +175,11 @@
               </p>
               <p style="margin-bottom: 0;">
                 <strong style="color: var(--color-text);" data-i18n="footer.phoneSecondaryLabel">Tél. secondaire :</strong>
-                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;">[À RENSEIGNER]</span>
+                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;"></span>
               </p>
               <p style="margin-bottom: 0;">
                 <strong style="color: var(--color-text);" data-i18n="footer.emailLabel">Email :</strong>
-                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;">[À RENSEIGNER]</span>
+                <a href="mailto:info@cirronyx.com" data-config="email">info@cirronyx.com</a>
               </p>
             </div>
 
@@ -199,16 +207,16 @@
 
             <div style="font-size: 0.9375rem; color: var(--color-text-muted); display: flex; flex-direction: column; gap: 0.5rem;">
               <p style="margin-bottom: 0;">
-                <strong style="color: var(--color-text);" data-i18n="footer.weekdaysLabel">Lundi - Vendredi :</strong>
-                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;">[À RENSEIGNER]</span>
+                <strong style="color: var(--color-text);" data-i18n="footer.weekdaysLabel">Lundi - Samedi :</strong>
+                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;"></span>
               </p>
               <p style="margin-bottom: 0;">
                 <strong style="color: var(--color-text);" data-i18n="footer.saturdayLabel">Samedi :</strong>
-                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;">[À RENSEIGNER]</span>
+                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;"></span>
               </p>
               <p style="margin-bottom: 0;">
                 <strong style="color: var(--color-text);" data-i18n="footer.sundayLabel">Dimanche :</strong>
-                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;">[À RENSEIGNER]</span>
+                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;"></span>
               </p>
             </div>
           </article>
@@ -231,15 +239,15 @@
             <div style="font-size: 0.9375rem; color: var(--color-text-muted); display: flex; flex-direction: column; gap: 0.5rem;">
               <p style="margin-bottom: 0;">
                 <strong style="color: var(--color-text);">Facebook :</strong>
-                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;">[À RENSEIGNER]</span>
+                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;"></span>
               </p>
               <p style="margin-bottom: 0;">
                 <strong style="color: var(--color-text);">Instagram :</strong>
-                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;">[À RENSEIGNER]</span>
+                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;"></span>
               </p>
               <p style="margin-bottom: 0;">
                 <strong style="color: var(--color-text);">TikTok :</strong>
-                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;">[À RENSEIGNER]</span>
+                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;"></span>
               </p>
             </div>
           </article>
@@ -299,8 +307,7 @@
           <div class="footer-contact-item">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
             <div>
-              <strong data-i18n="footer.emailLabel">Email :</strong><br>
-              <span style="font-family: var(--font-family-mono); font-size: 0.8125rem;">[À RENSEIGNER]</span>
+              <strong data-i18n="footer.emailLabel">Email :</strong><a href="mailto:info@cirronyx.com" data-config="email">info@cirronyx.com</a>
             </div>
           </div>
         </div>
@@ -308,16 +315,16 @@
         <div class="footer-col">
           <h3 data-i18n="footer.hoursTitle">Horaires d'ouverture</h3>
           <p style="font-size: 0.875rem; margin-bottom: 0.5rem;">
-            <strong data-i18n="footer.weekdaysLabel">Lundi - Vendredi :</strong><br>
-            <span style="font-family: var(--font-family-mono); font-size: 0.8125rem;">[À RENSEIGNER]</span>
+            <strong data-i18n="footer.weekdaysLabel">Lundi - Samedi :</strong><br>
+            <span>8 h 00 - 18 h 00</span>
           </p>
           <p style="font-size: 0.875rem; margin-bottom: 0.5rem;">
             <strong data-i18n="footer.saturdayLabel">Samedi :</strong><br>
-            <span style="font-family: var(--font-family-mono); font-size: 0.8125rem;">[À RENSEIGNER]</span>
+            <span>8 h 00 - 18 h 00</span>
           </p>
           <p style="font-size: 0.875rem; margin-bottom: 0;">
             <strong data-i18n="footer.sundayLabel">Dimanche :</strong><br>
-            <span style="font-family: var(--font-family-mono); font-size: 0.8125rem;">[À RENSEIGNER]</span>
+            <span data-i18n="footer.sundayClosed">Fermé</span>
           </p>
         </div>
       </div>

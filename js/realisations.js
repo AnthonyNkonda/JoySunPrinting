@@ -299,7 +299,7 @@
         showMoreBtn.style.display = "none";
       } else {
         showMoreBtn.style.display = "inline-flex";
-        showMoreBtn.textContent = `${labels.showMore} (${data.length - visibleCount})`;
+        showMoreBtn.textContent = labels.showMore;
       }
     }
 
@@ -330,7 +330,7 @@
     lbImg.src = item.medium || item.original;
     lbImg.alt = `${labels.altPrefix}${item.id}`;
     lbImg.style.aspectRatio = `${item.width} / ${item.height}`;
-    lbCounter.textContent = `${currentLightboxIndex + 1} / ${data.length}`;
+    lbCounter.textContent = "";
     const nextItem = data[(currentLightboxIndex + 1) % data.length];
     const preload = new Image();
     preload.src = nextItem.medium || nextItem.original;

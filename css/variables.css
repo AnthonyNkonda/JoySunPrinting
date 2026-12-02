@@ -16,6 +16,8 @@
   --color-surface: #FFFFFF;
   --color-surface-alt: #F4EFEA;
   --color-header-glass: rgba(255, 255, 255, 0.86);
+  --color-header-control: rgba(255, 255, 255, 0.08);
+  --color-header-control-hover: rgba(255, 255, 255, 0.14);
 
   /* Typographie & Contrastes (Noir profond & Gris neutres) */
   --color-text: #18181B;
@@ -56,13 +58,14 @@
   --border: #E4DFD7;
   --focus: #C81E25;
 
-  /* --- TYPOGRAPHIE AUTO-HÉBERGÉE & REPLI SYSTÈME (Zéro appel réseau) --- */
-  /* Décommenter les @font-face ci-dessous dès le dépôt des fichiers .woff2 dans ./fonts/ */
-  --font-family-base: "Suisse Int'l", "Suisse Intl", "Suisse Fallback", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-family-display: "Bebas Neue", "Bebas Fallback", Impact, "Arial Narrow", "Helvetica Neue", sans-serif;
-  --font-family-hero: "Sexsmith", "Suisse Int'l", system-ui, -apple-system, sans-serif;
-  --font-family-accent: "Rene", Georgia, "Times New Roman", serif;
-  --font-family-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  /* --- TYPOGRAPHIE UNIQUE AUTO-HÉBERGÉE --- */
+  --font-family-base: "Montserrat", "Montserrat Fallback", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-extra-bold: 800;
+  --fw-black: 900;
 
   /* Tailles de texte */
   --font-size-xs: 0.75rem;    /* 12px */
@@ -114,7 +117,7 @@
   --transition-spring: 380ms cubic-bezier(0.22, 1, 0.36, 1);
 
   /* --- TYPOGRAPHIE EXPRESSIVE --- */
-  --font-size-display: clamp(3rem, 7vw, 6rem);    /* Bebas grands titres */
+  --font-size-display: clamp(3rem, 7vw, 6rem);
   --font-size-display-sm: clamp(2rem, 4.5vw, 3.5rem);
   --font-size-watermark: clamp(8rem, 20vw, 18rem); /* Filigrane décoratif */
   --space-section: clamp(4rem, 9vw, 8rem);
@@ -125,7 +128,7 @@
     --font-size-hero: 2.75rem; /* 44px sur tablette/desktop */
     --font-size-3xl: 2.25rem;  /* 36px */
     --font-size-2xl: 1.75rem;  /* 28px */
-    --header-height: 80px;
+    --header-height: 72px;
   }
 }
 

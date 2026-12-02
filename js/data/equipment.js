@@ -1,5 +1,5 @@
 /**
- * Données structurées bilingues des 14 équipements
+ * Données structurées bilingues des équipements
  * Source : Brief Équipements & Services (Lignes 01 à 14)
  * Corrections : "plotter de découpe" / "Découpe grand format" (04), "pressage à chaud" (13), zéro superlatif.
  */
@@ -136,7 +136,7 @@ window.EQUIPMENT_DATA = [
       en: "Stamp-making machine"
     },
     quantity: 1,
-    image: "./images/machines/stamp-making-machine.webp",
+    image: "./images/machines/fabrication_tampon.webp",
     family: {
       fr: "Tampons & marquage",
       en: "Stamps & marking"

@@ -1,13 +1,13 @@
-/**
- * Aesthetic Overhaul — Joysun Printing (passe esthétique)
- * Sections sombres alternées, hero expressif, marquee, bandeau about, 
- * CTA rouge pleine largeur, typographie expressive Bebas Neue.
- * Accessibilité : contrastes AA, reduced-motion, aria-hidden décoratifs.
+﻿/**
+ * Aesthetic Overhaul â€” Joysun Printing (passe esthÃ©tique)
+ * Sections sombres alternÃ©es, hero expressif, marquee, bandeau about,
+ * CTA rouge pleine largeur, typographie expressive.
+ * AccessibilitÃ© : contrastes AA, reduced-motion, aria-hidden dÃ©coratifs.
  */
 
 /* ==========================================================================
-   HERO EXPRESSIF — Page d'accueil
-   fond sombre full-width, photo machine en bg, overlay, filigrane décoratif
+   HERO EXPRESSIF â€” Page d'accueil
+   fond sombre full-width, photo machine en bg, overlay, filigrane dÃ©coratif
    ========================================================================== */
 
 .hero-section {
@@ -28,7 +28,7 @@
   z-index: 0;
 }
 
-/* Photo de machine en arrière-plan */
+/* Photo de machine en arriÃ¨re-plan */
 .hero-bg-img {
   position: absolute;
   inset: 0;
@@ -54,12 +54,12 @@
   z-index: 1;
 }
 
-/* Filigrane décoratif Bebas */
+/* Filigrane decoratif */
 .hero-watermark {
   position: absolute;
   bottom: -2%;
   left: -1%;
-  font-family: var(--font-family-display);
+  font-family: var(--font-family-base);
   font-size: var(--font-size-watermark);
   line-height: 0.85;
   color: rgba(255,255,255,0.03);
@@ -94,7 +94,7 @@
   margin-bottom: var(--space-6);
 }
 
-/* Lignes du titre héro pour reveal clip-path */
+/* Lignes du titre hÃ©ro pour reveal clip-path */
 .hero-line {
   display: block;
   overflow: hidden;
@@ -120,7 +120,7 @@
   color: var(--color-text-muted-on-dark);
 }
 
-/* Filet décoratif rouge sous le hero */
+/* Filet dÃ©coratif rouge sous le hero */
 .hero-filet {
   display: block;
   width: 48px;
@@ -130,7 +130,7 @@
   margin: 0 auto var(--space-5);
 }
 
-/* Bouton secondaire adapté dark */
+/* Bouton secondaire adaptÃ© dark */
 .hero-section .btn-secondary {
   background-color: rgba(255,255,255,0.08);
   color: var(--color-text-on-dark);
@@ -142,7 +142,7 @@
   border-color: rgba(255,255,255,0.2);
 }
 
-/* Lien réalisations dans le hero */
+/* Lien rÃ©alisations dans le hero */
 .hero-section p a {
   color: var(--color-text-muted-on-dark);
   text-decoration: underline;
@@ -153,7 +153,7 @@
 }
 
 /* ==========================================================================
-   ATOUTS — Section sombre, 3 blocs larges avec grand SVG
+   ATOUTS â€” Section sombre, 3 blocs larges avec grand SVG
    ========================================================================== */
 
 .atouts-section {
@@ -232,7 +232,7 @@
 }
 
 .atout-title {
-  font-family: var(--font-family-display);
+  font-family: var(--font-family-base);
   font-size: 1.4rem;
   font-weight: 400;
   letter-spacing: 0.04em;
@@ -247,7 +247,7 @@
 }
 
 /* ==========================================================================
-   MARQUEE — Bande de services en défilement
+   MARQUEE â€” Bande de services en dÃ©filement
    ========================================================================== */
 
 .marquee-section-wrapper {
@@ -256,7 +256,7 @@
 }
 
 /* ==========================================================================
-   SERVICES PHARES — Section claire
+   SERVICES PHARES â€” Section claire
    ========================================================================== */
 
 .services-featured-section {
@@ -317,7 +317,7 @@
 }
 
 /* ==========================================================================
-   ÉQUIPEMENTS PREVIEW — Section sombre alternée
+   Ã‰QUIPEMENTS PREVIEW â€” Section sombre alternÃ©e
    ========================================================================== */
 
 .equipment-dark-section {
@@ -337,9 +337,9 @@
   color: var(--color-text-muted-on-dark);
 }
 
-/* Numéro de machine décoratif */
+/* NumÃ©ro de machine dÃ©coratif */
 .equip-number-deco {
-  font-family: var(--font-family-display);
+  font-family: var(--font-family-base);
   font-size: 3.5rem;
   color: rgba(255,255,255,0.05);
   line-height: 1;
@@ -350,7 +350,7 @@
   user-select: none;
 }
 
-/* Carte équipement sur fond sombre */
+/* Carte Ã©quipement sur fond sombre */
 .card-dark-equip {
   background-color: var(--color-card-dark);
   border: 1px solid var(--color-border-dark);
@@ -383,7 +383,7 @@
   color: var(--color-text-muted-on-dark);
 }
 
-/* Notes techniques boîte sombre */
+/* Notes techniques boÃ®te sombre */
 .technical-notes-box {
   margin-top: var(--space-8);
   margin-bottom: var(--space-8);
@@ -424,7 +424,7 @@
   color: var(--color-text-on-dark);
 }
 
-/* Bouton secondaire adapté dark pour liens "Voir tout" */
+/* Bouton secondaire adaptÃ© dark pour liens "Voir tout" */
 .equipment-dark-section .btn-secondary {
   background-color: rgba(255,255,255,0.07);
   color: var(--color-text-on-dark);
@@ -437,7 +437,7 @@
 }
 
 /* ==========================================================================
-   BANDEAU ABOUT / ATELIER — image + texte (pleine largeur)
+   BANDEAU ABOUT / ATELIER â€” image + texte (pleine largeur)
    ========================================================================== */
 
 .about-band {
@@ -491,7 +491,7 @@
 }
 
 .about-band-content h2 {
-  font-family: var(--font-family-display);
+  font-family: var(--font-family-base);
   font-size: clamp(2rem, 4vw, 3.2rem);
   letter-spacing: 0.04em;
   color: var(--color-text-on-dark);
@@ -516,7 +516,7 @@
 }
 
 /* ==========================================================================
-   CTA BANNER — Section rouge pleine largeur
+   CTA BANNER â€” Section rouge pleine largeur
    ========================================================================== */
 
 .cta-banner-section {
@@ -527,7 +527,7 @@
   overflow: hidden;
 }
 
-/* Halo sombre derrière le CTA */
+/* Halo sombre derriÃ¨re le CTA */
 .cta-banner-section::before {
   content: "";
   position: absolute;
@@ -542,13 +542,13 @@
   pointer-events: none;
 }
 
-/* Filigrane "PRINT" derrière */
+/* Filigrane "PRINT" derriÃ¨re */
 .cta-banner-section::after {
   content: "PRINT";
   position: absolute;
   bottom: -5%;
   left: -1%;
-  font-family: var(--font-family-display);
+  font-family: var(--font-family-base);
   font-size: clamp(5rem, 15vw, 12rem);
   line-height: 0.85;
   letter-spacing: 0.04em;
@@ -566,7 +566,7 @@
 }
 
 .cta-banner-card h2 {
-  font-family: var(--font-family-display);
+  font-family: var(--font-family-base);
   font-size: clamp(2rem, 5vw, 3.75rem);
   letter-spacing: 0.04em;
   color: var(--color-white);
@@ -594,7 +594,7 @@
 }
 
 /* ==========================================================================
-   SECTIONS STANDARD — Variantes dark/light pour les pages internes
+   SECTIONS STANDARD â€” Variantes dark/light pour les pages internes
    ========================================================================== */
 
 .section-padding {
@@ -624,7 +624,7 @@
 }
 
 .section-subtitle {
-  font-family: var(--font-family-accent);
+  font-family: var(--font-family-base);
   font-size: var(--font-size-base);
   line-height: var(--line-height-normal);
 }
@@ -634,7 +634,7 @@
   margin-top: var(--space-10);
 }
 
-/* Sections dark : section-title et section-subtitle adaptées */
+/* Sections dark : section-title et section-subtitle adaptÃ©es */
 .section-dark .section-header .section-title {
   color: var(--color-text-on-dark);
 }
@@ -656,7 +656,7 @@
 }
 
 /* ==========================================================================
-   PAGE SERVICES — Section catalogue light + FAQ dark
+   PAGE SERVICES â€” Section catalogue light + FAQ dark
    ========================================================================== */
 
 .services-catalog-section {
@@ -758,7 +758,7 @@
 }
 
 /* ==========================================================================
-   PAGE ÉQUIPEMENTS — Catalogue dark
+   PAGE Ã‰QUIPEMENTS â€” Catalogue dark
    ========================================================================== */
 
 .equipment-catalog-section {
@@ -781,7 +781,7 @@
 }
 
 .family-title {
-  font-family: var(--font-family-display);
+  font-family: var(--font-family-base);
   font-size: clamp(1.5rem, 3vw, 2.2rem);
   letter-spacing: 0.05em;
   color: var(--color-text-on-dark);
@@ -869,7 +869,7 @@
 }
 
 /* ==========================================================================
-   PAGE DEVIS — Fond sombre
+   PAGE DEVIS â€” Fond sombre
    ========================================================================== */
 
 .quote-page-section {
@@ -905,7 +905,7 @@
 }
 
 /* ==========================================================================
-   PAGE CONTACT — Fond alternant
+   PAGE CONTACT â€” Fond alternant
    ========================================================================== */
 
 .contact-page-section {
@@ -979,7 +979,7 @@
 }
 
 /* ==========================================================================
-   PAGE RÉALISATIONS — Section galerie light/dark
+   PAGE RÃ‰ALISATIONS â€” Section galerie light/dark
    ========================================================================== */
 
 .work-hero {
@@ -1039,12 +1039,12 @@
   border-bottom: 1px solid var(--color-border-dark);
 }
 
-/* Filigrane numérique/lettre décoratif */
+/* Filigrane numÃ©rique/lettre dÃ©coratif */
 .page-hero-watermark {
   position: absolute;
   right: -2%;
   bottom: -10%;
-  font-family: var(--font-family-display);
+  font-family: var(--font-family-base);
   font-size: clamp(6rem, 18vw, 14rem);
   line-height: 0.85;
   color: rgba(255,255,255,0.03);
@@ -1054,7 +1054,7 @@
   user-select: none;
 }
 
-/* Halo rouge dans le héro des pages internes */
+/* Halo rouge dans le hÃ©ro des pages internes */
 .page-hero-halo {
   position: absolute;
   left: -5%;
@@ -1075,7 +1075,7 @@
 }
 
 .page-hero h1 {
-  font-family: var(--font-family-display);
+  font-family: var(--font-family-base);
   font-size: var(--font-size-display-sm);
   letter-spacing: 0.04em;
   color: var(--color-text-on-dark);
@@ -1092,7 +1092,7 @@
 }
 
 /* ==========================================================================
-   FORMULAIRE DEVIS — Adaptation dark
+   FORMULAIRE DEVIS â€” Adaptation dark
    ========================================================================== */
 
 .form-label {
@@ -1147,7 +1147,7 @@
 }
 
 /* ==========================================================================
-   REDUCED MOTION — Toutes animations optionnelles désactivées
+   REDUCED MOTION â€” Toutes animations optionnelles dÃ©sactivÃ©es
    ========================================================================== */
 
 @media (prefers-reduced-motion: reduce) {
@@ -1166,4 +1166,3 @@
     transform: none;
   }
 }
-

@@ -15,6 +15,7 @@
       drawer.classList.add("open");
       drawer.setAttribute("aria-hidden", "false");
       toggleBtn.setAttribute("aria-expanded", "true");
+      document.body.classList.add("mobile-menu-open");
       document.body.style.overflow = "hidden";
     }
 
@@ -22,6 +23,7 @@
       drawer.classList.remove("open");
       drawer.setAttribute("aria-hidden", "true");
       toggleBtn.setAttribute("aria-expanded", "false");
+      document.body.classList.remove("mobile-menu-open");
       document.body.style.overflow = "";
     }
 
@@ -74,6 +76,20 @@
       }
     });
 
+    const lang = window.I18N ? window.I18N.getCurrentLanguage() : "fr";
+    document.querySelectorAll("[data-config=\'email\']").forEach(el => { el.textContent = cfg.email; el.href = `mailto:${cfg.email}`; });
+    document.querySelectorAll("[data-config-hours]").forEach(el => {
+      const hours = cfg.openingHours.find(item => item.closed === (el.dataset.configHours === "closed"));
+      const value = hours && (hours[lang] || hours.fr);
+      el.textContent = value ? (el.dataset.configHours === "open" ? value.split(": ").slice(1).join(": ") : (lang === "en" ? "Closed" : "Fermé")) : "";
+    });
+    document.querySelectorAll("[data-config-social]").forEach(el => {
+      const profile = cfg.socials[el.dataset.configSocial];
+      if (!profile) return;
+      el.textContent = profile.label;
+      if (profile.url) { el.href = profile.url; el.target = "_blank"; el.rel = "noopener"; }
+    });
+
     document.querySelectorAll("[data-config='phone-link']").forEach(el => {
       if (cfg.phoneDisplay && !cfg.phoneDisplay.includes("[À RENSEIGNER]")) {
         el.textContent = cfg.phoneDisplay;
@@ -123,7 +139,7 @@
     return `
       <article class="card service-catalog-card reveal" id="service-card-${service.id}" style="transition-delay: ${Math.min(index * 45, 220)}ms;">
         <div class="service-visual-media">
-          <img src="${service.mainImage}" alt="${title}" loading="lazy" width="480" height="300" onerror="this.onerror=null; this.src='./images/machines/stamp-making-machine.webp';">
+            ${service.mainImage ? `<img src="${service.mainImage}" alt="${title}" loading="lazy" width="480" height="300" onerror="this.replaceWith(Object.assign(document.createElement('div'), {className:'equipment-photo-fallback', textContent:'${title}'}));">` : `<div class="equipment-photo-fallback">${title}</div>`}
           ${thumbsHTML}
         </div>
 
@@ -201,8 +217,6 @@
       const name = item.name[lang] || item.name.fr;
       const capability = item.mainCapability[lang] || item.mainCapability.fr;
       const dict = lang === "en" ? window.I18N_EN : window.I18N_FR;
-      const qtyText = `${dict.common.quantityBadge} ${item.quantity}`;
-      const equipLabel = dict.common.equipmentPrefix;
 
       return `
         <article class="card equipment-card-compact reveal" style="transition-delay: ${idx * 45}ms;">
@@ -211,8 +225,8 @@
           </div>
           <div class="card-body" style="padding: 1rem;">
             <div class="equipment-meta-row">
-              <span class="badge badge-primary">${equipLabel} ${item.id}</span>
-              <span class="equipment-qty-pill">${qtyText}</span>
+              <span class="badge badge-primary">${item.family[lang] || item.family.fr}</span>
+              ${item.quantity > 1 ? `<span class="equipment-qty-pill">${item.quantity} ${lang === "en" ? "units" : "unités"}</span>` : ""}
             </div>
             <h3 style="font-size: 1rem; margin-bottom: 0.5rem; line-height: 1.3;">${name}</h3>
             <p style="font-size: 0.8125rem; color: var(--color-text-muted); margin-bottom: 0;">${capability}</p>
@@ -239,8 +253,6 @@
     const capabilityLabel = dict.equipment_page.capabilityLabel;
     const serviceLabel = dict.equipment_page.serviceLabel;
     const noteLabel = dict.equipment_page.noteLabel;
-    const qtyLabel = dict.common.quantityBadge;
-    const equipLabel = dict.common.equipmentPrefix;
 
     container.innerHTML = Object.keys(families).map(famName => {
       const items = families[famName];
@@ -248,7 +260,6 @@
         <section class="family-group" aria-label="${famName}">
           <div class="family-header">
             <h2 class="family-title">${famName}</h2>
-            <span class="badge badge-neutral">${items.length} ${lang === "en" ? "items" : "équipements"}</span>
           </div>
           <div class="equipment-catalog-grid">
             ${items.map((item, idx) => {
@@ -260,12 +271,12 @@
               return `
                 <article class="card equipment-catalog-card reveal" id="equipment-${item.id}" style="transition-delay: ${Math.min(idx * 45, 180)}ms;">
                   <div class="card-media">
-                    <img src="${item.image}" alt="${name}" loading="lazy" width="400" height="300" onerror="this.onerror=null; this.src='./images/machines/stamp-making-machine.webp';">
+                    ${item.image ? `<img src="${item.image}" alt="${name}" loading="lazy" width="400" height="300" onerror="this.replaceWith(Object.assign(document.createElement('div'), {className:'equipment-photo-fallback', textContent:'${name}'}));">` : `<div class="equipment-photo-fallback">${name}</div>`}
                   </div>
                   <div class="card-body">
                     <div class="equipment-meta-row">
-                      <span class="badge badge-primary">${equipLabel} ${item.id}</span>
-                      <span class="equipment-qty-pill">${qtyLabel} ${item.quantity}</span>
+                      <span class="badge badge-primary">${item.family[lang] || item.family.fr}</span>
+                      ${item.quantity > 1 ? `<span class="equipment-qty-pill">${item.quantity} ${lang === "en" ? "units" : "unités"}</span>` : ""}
                     </div>
                     <h3 style="font-size: 1.125rem; margin-bottom: 0.75rem; color: var(--color-text);">${name}</h3>
                     <div class="equipment-detail-list">
@@ -328,8 +339,41 @@
     root.setAttribute("aria-label", labels.join(", "));
   }
 
+  function initHeroExperience() {
+    const hero = document.querySelector(".hero-section");
+    const collage = hero && hero.querySelector("[data-hero-collage]");
+    if (!hero || !collage) return;
+    const connection = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+    const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const lowPower = navigator.hardwareConcurrency <= 4 || (navigator.deviceMemory && navigator.deviceMemory <= 2) ||
+      (connection && (connection.saveData || /(^|-)2g$/.test(connection.effectiveType || "")));
+    if (reducedMotion || lowPower) return;
+
+    document.documentElement.classList.add("hero-motion-enabled");
+    if (!window.matchMedia || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+    let frame = 0;
+    let x = 0;
+    let y = 0;
+    hero.addEventListener("pointermove", event => {
+      const bounds = hero.getBoundingClientRect();
+      x = ((event.clientX - bounds.left) / bounds.width - 0.5) * 10;
+      y = ((event.clientY - bounds.top) / bounds.height - 0.5) * 8;
+      if (frame) return;
+      frame = window.requestAnimationFrame(() => {
+        collage.style.setProperty("--hero-parallax-x", `${x.toFixed(1)}px`);
+        collage.style.setProperty("--hero-parallax-y", `${y.toFixed(1)}px`);
+        frame = 0;
+      });
+    }, { passive: true });
+    hero.addEventListener("pointerleave", () => {
+      collage.style.setProperty("--hero-parallax-x", "0px");
+      collage.style.setProperty("--hero-parallax-y", "0px");
+    }, { passive: true });
+  }
+
   // --- 9. INITIALISATION GLOBALE ---
   function init() {
+    initHeroExperience();
     initMobileMenu();
     hydrateConfigFields();
     updateFloatingWhatsApp();

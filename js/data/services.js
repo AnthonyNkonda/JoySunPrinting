@@ -1,13 +1,13 @@
 /**
- * Données structurées bilingues des 10 catégories de services (A à J)
+ * Données structurées bilingues des catégories de services (A à J)
  * Source : Brief Équipements & Services — Joysun Printing
  * Visuels associés strictement aux machines correspondantes (./images/machines/)
  */
 window.SERVICES_DATA = [
   {
     id: "A",
-    mainImage: "./images/machines/a3-ricoh-printer.webp",
-    thumbs: ["./images/machines/a4-ricoh-printer.webp"],
+    mainImage: "./images/machines/a4-ricoh-printer.webp",
+    thumbs: [],
     icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>`,
     title: {
       fr: "Impression de documents",
@@ -36,8 +36,8 @@ window.SERVICES_DATA = [
       ]
     },
     equipment: {
-      fr: "Imprimantes Ricoh A4 et A3 (Équipements 07 et 11)",
-      en: "A4 and A3 Ricoh printers (Equipment 07 & 11)"
+      fr: "Imprimantes Ricoh A4 et A3",
+      en: "A4 and A3 Ricoh printers"
     },
     prudence: {
       fr: "Selon les papiers et options de finition disponibles.",
@@ -316,7 +316,7 @@ window.SERVICES_DATA = [
   },
   {
     id: "I",
-    mainImage: "./images/machines/stamp-making-machine.webp",
+    mainImage: "./images/machines/fabrication_tampon.webp",
     thumbs: [],
     icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v8M8 6h8M6 10h12v4a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4v-4z"></path><rect x="4" y="18" width="16" height="4" rx="1"></rect></svg>`,
     title: {
@@ -344,8 +344,8 @@ window.SERVICES_DATA = [
       ]
     },
     equipment: {
-      fr: "Machine de fabrication de tampons (Équipement 06)",
-      en: "Stamp-making machine (Equipment 06)"
+      fr: "Machine de fabrication de tampons",
+      en: "Stamp-making machine"
     },
     prudence: {
       fr: "Formats de boîtiers et couleurs d'encre selon disponibilité.",
@@ -389,7 +389,7 @@ window.SERVICES_DATA = [
     },
     equipment: {
       fr: "Machine à broder (Équipement 14)",
-      en: "Embroidery machine (Equipment 14)"
+      en: "Embroidery machine"
     },
     prudence: {
       fr: "Selon la surface de broderie, le fichier et l'épaisseur du textile.",

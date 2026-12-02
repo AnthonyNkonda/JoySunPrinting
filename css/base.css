@@ -3,21 +3,20 @@
  * Inclut les piles de repli métriques (size-adjust) et les règles Apple Design / UI UX Pro Max
  */
 @font-face {
-  font-family: "Suisse Fallback";
-  src: local("Arial"), local("Segoe UI"), local("Helvetica Neue");
-  size-adjust: 100%;
-  ascent-override: 94%;
-  descent-override: 24%;
-  line-gap-override: 0%;
+  font-family: "Montserrat";
+  src: url("../font/Montserrat-Variable.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Bebas Fallback";
-  src: local("Impact"), local("Arial Narrow");
-  size-adjust: 98%;
-  ascent-override: 90%;
-  descent-override: 18%;
+  font-family: "Montserrat Fallback";
+  src: local("Arial");
+  size-adjust: 99.7%;
+  ascent-override: 96.8%;
+  descent-override: 25.1%;
+  line-gap-override: 0%;
   font-display: swap;
 }
 
@@ -221,22 +220,23 @@ main {
 /* Typographie standard (tracking optique par taille) */
 h1, h2, h3, h4, h5, h6 {
   line-height: var(--line-height-tight);
-  font-weight: 700;
+  font-weight: var(--fw-bold);
 }
 
 h1 {
-  font-family: var(--font-family-hero);
+  font-family: var(--font-family-base);
   font-size: var(--font-size-hero);
+  font-weight: var(--fw-extra-bold);
   letter-spacing: -0.02em;
   line-height: 1.08;
 }
 
 h2 {
-  font-family: var(--font-family-display);
+  font-family: var(--font-family-base);
   font-size: var(--font-size-3xl);
-  letter-spacing: 0.03em;
+  font-weight: var(--fw-extra-bold);
+  letter-spacing: -0.02em;
   line-height: 1.08;
-  font-weight: 400;
 }
 
 h3 {
@@ -246,6 +246,8 @@ h3 {
 
 p {
   margin-bottom: var(--space-4);
+  font-weight: var(--fw-regular);
+  line-height: 1.6;
 }
 
 p:last-child {
@@ -355,7 +357,7 @@ ul, ol {
 /* Eyebrow / label de section */
 .section-eyebrow {
   display: inline-block;
-  font-family: var(--font-family-display);
+  font-family: var(--font-family-base);
   font-size: 0.9rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -402,7 +404,7 @@ ul, ol {
 /* Card eyebrow pill */
 .card-eyebrow {
   display: inline-block;
-  font-family: var(--font-family-display);
+  font-family: var(--font-family-base);
   font-size: 0.72rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -456,7 +458,7 @@ ul, ol {
   align-items: center;
   gap: var(--space-4);
   padding: 0 var(--space-6);
-  font-family: var(--font-family-display);
+  font-family: var(--font-family-base);
   font-size: clamp(1.1rem, 2vw, 1.5rem);
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -489,25 +491,6 @@ ul, ol {
   background-size: 200px 200px;
   z-index: 0;
   border-radius: inherit;
-}
-
-@font-face {
-  font-family: "Suisse Fallback";
-  src: local("Arial"), local("Segoe UI"), local("Helvetica Neue");
-  size-adjust: 100%;
-  ascent-override: 94%;
-  descent-override: 24%;
-  line-gap-override: 0%;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Bebas Fallback";
-  src: local("Impact"), local("Arial Narrow");
-  size-adjust: 98%;
-  ascent-override: 90%;
-  descent-override: 18%;
-  font-display: swap;
 }
 
 *, *::before, *::after {
@@ -632,14 +615,14 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 h1 {
-  font-family: var(--font-family-hero);
+  font-family: var(--font-family-base);
   font-size: var(--font-size-hero);
   letter-spacing: -0.02em;
   line-height: 1.08;
 }
 
 h2 {
-  font-family: var(--font-family-display);
+  font-family: var(--font-family-base);
   font-size: var(--font-size-3xl);
   letter-spacing: 0.03em;
   line-height: 1.08;

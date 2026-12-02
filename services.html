@@ -3,12 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/brand/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="./images/brand/icon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="./images/brand/icon-512.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./images/brand/apple-touch-icon.png">
   <title data-i18n="meta.servicesTitle">Nos Services d'Impression & Personnalisation — Joysun Printing</title>
-  <meta name="description" content="Catalogue des 10 catégories de services d'impression et de marquage : documents, bannières, stickers, textile DTF, objets UV DTF, sublimation, lamination, badges, tampons et broderie." data-i18n-meta="meta.servicesDescription">
+  <meta name="description" content="Services d’impression et de marquage à Yaoundé : documents, bannières, stickers, textile DTF, objets UV DTF, sublimation, lamination, badges, tampons et broderie." data-i18n-meta="meta.servicesDescription">
   
   <!-- Balises Open Graph / Réseaux sociaux -->
   <meta property="og:title" content="Nos Services d'Impression & Personnalisation — Joysun Printing">
-  <meta property="og:description" content="Catalogue des 10 catégories de services d'impression et de marquage à Yaoundé.">
+  <meta property="og:description" content="Services d’impression et de marquage à Yaoundé.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://joysun.cm/services.html">
   <meta property="og:site_name" content="Joysun Printing">
@@ -26,9 +30,11 @@
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "Joysun Printing",
-    "description": "Catalogue des 10 catégories de services d'impression et de marquage à Yaoundé.",
+    "description": "Services d’impression et de marquage à Yaoundé.",
     "url": "https://joysun.cm/services.html",
+    "logo": "https://joysun.cm/images/brand/logo.webp",
     "telephone": "+237693048881",
+    "email": "info@cirronyx.com",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Rond-Point Express",
@@ -55,7 +61,7 @@
   <header class="site-header on-dark">
     <div class="container">
       <a href="index.html" class="site-logo" aria-label="Joysun Printing Accueil" data-i18n-aria-label="nav.logoAria">
-        <span class="site-logo-mark" aria-hidden="true">J</span>
+        <img class="site-logo-mark" src="./images/brand/logo.webp" width="36" height="36" alt="" aria-hidden="true">
         <span class="site-logo-text">Joysun<span>Printing</span></span>
       </a>
 
@@ -64,7 +70,6 @@
         <a href="services.html" class="nav-link active" data-i18n="nav.services" aria-current="page">Services</a>
         <a href="equipements.html" class="nav-link" data-i18n="nav.equipment">Équipements</a>
         <a href="realisations.html" class="nav-link" data-i18n="nav.work">Réalisations</a>
-        <a href="devis.html" class="nav-link" data-i18n="nav.quote">Demander un devis</a>
         <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
       </nav>
 
@@ -74,7 +79,7 @@
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
         </div>
 
-        <a href="devis.html" class="btn btn-primary btn-sm" data-i18n="nav.quoteBtn">Devis rapide</a>
+        <a href="devis.html" class="btn btn-sm header-quote-cta"><span class="header-quote-label-full" data-i18n="nav.quoteBtn">Devis rapide</span><span class="header-quote-label-short" data-i18n="nav.quoteShort">Devis</span></a>
 
         <button type="button" class="mobile-nav-toggle" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Ouvrir le menu de navigation" data-i18n-aria-label="nav.menuOpen">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -91,10 +96,13 @@
       <a href="services.html" class="nav-link active" data-i18n="nav.services" aria-current="page">Services</a>
       <a href="equipements.html" class="nav-link" data-i18n="nav.equipment">Équipements</a>
       <a href="realisations.html" class="nav-link" data-i18n="nav.work">Réalisations</a>
-      <a href="devis.html" class="nav-link" data-i18n="nav.quote">Demander un devis</a>
       <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
-      <div style="margin-top: auto; padding-top: 1rem;">
-        <a href="devis.html" class="btn btn-primary btn-full" data-i18n="nav.quote">Demander un devis</a>
+      <div class="mobile-drawer-footer">
+        <a href="devis.html" class="btn btn-full drawer-quote-cta" data-i18n="nav.quote">Demander un devis</a>
+        <div class="lang-selector" role="group" aria-label="Sélecteur de langue" data-i18n-aria-label="nav.langToggle">
+          <button type="button" class="lang-btn active" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
       </div>
     </div>
   </header>
@@ -111,13 +119,13 @@
           <div class="section-badge">
             <span class="badge badge-primary" data-i18n="services_page.badge">Catalogue exhaustif</span>
           </div>
-          <h1 class="section-title" data-i18n="services_page.title">Nos 10 catégories de services</h1>
+          <h1 class="section-title" data-i18n="services_page.title">Nos catégories de services</h1>
           <p class="section-subtitle" data-i18n="services_page.subtitle">
             Chaque prestation est réalisée selon les spécifications techniques de nos équipements d'atelier. Sélectionnez une catégorie pour demander un devis.
           </p>
         </div>
 
-        <!-- Catalogue des 10 catégories A à J injecté dynamiquement -->
+        <!-- Catalogue des catégories A à J injecté dynamiquement -->
         <div id="services-catalog-container" class="services-catalog-grid">
           <!-- Rempli par main.js -->
         </div>
@@ -308,8 +316,7 @@
           <div class="footer-contact-item">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
             <div>
-              <strong data-i18n="footer.emailLabel">Email :</strong><br>
-              <span style="font-family: var(--font-family-mono); font-size: 0.8125rem;">[À RENSEIGNER]</span>
+              <strong data-i18n="footer.emailLabel">Email :</strong><a href="mailto:info@cirronyx.com" data-config="email">info@cirronyx.com</a>
             </div>
           </div>
         </div>
@@ -317,16 +324,16 @@
         <div class="footer-col">
           <h3 data-i18n="footer.hoursTitle">Horaires d'ouverture</h3>
           <p style="font-size: 0.875rem; margin-bottom: 0.5rem;">
-            <strong data-i18n="footer.weekdaysLabel">Lundi - Vendredi :</strong><br>
-            <span style="font-family: var(--font-family-mono); font-size: 0.8125rem;">[À RENSEIGNER]</span>
+            <strong data-i18n="footer.weekdaysLabel">Lundi - Samedi :</strong><br>
+            <span>8 h 00 - 18 h 00</span>
           </p>
           <p style="font-size: 0.875rem; margin-bottom: 0.5rem;">
             <strong data-i18n="footer.saturdayLabel">Samedi :</strong><br>
-            <span style="font-family: var(--font-family-mono); font-size: 0.8125rem;">[À RENSEIGNER]</span>
+            <span>8 h 00 - 18 h 00</span>
           </p>
           <p style="font-size: 0.875rem; margin-bottom: 0;">
             <strong data-i18n="footer.sundayLabel">Dimanche :</strong><br>
-            <span style="font-family: var(--font-family-mono); font-size: 0.8125rem;">[À RENSEIGNER]</span>
+            <span data-i18n="footer.sundayClosed">Fermé</span>
           </p>
         </div>
       </div>
