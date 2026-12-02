@@ -44,7 +44,7 @@ Restant en `[À RENSEIGNER]` (absents ou non confirmés sur `joysun.cm`) :
 
 ## 6. Page Réalisations (`realisations.html`)
 - [x] **Hero Réalisations :** Mur d’images WebP en grille statique sans JavaScript, animé sur les appareils compatibles et remplacé par la mosaïque statique en mode réduit ou économe.
-- [ ] **Images traitées :** 42 réalisations uniques générées dans `./images/realisation/thumbs/` (480 px WebP) et `./images/realisation/medium/` (1200 px WebP) sans modifier les originaux (`IMG_9956.webp` doublon de `IMG_9956.HEIC` ignoré).
+- [ ] **Images traitées :** 42 réalisations conservées en WebP dans `./images/realisation/medium/`; les sources HEIC/JPEG et le dossier de vignettes ont été retirés du dépôt, et les références utilisent les rendus medium.
 - [ ] **Légendes éventuelles :** Les photos portent un `alt` générique bilingue (`Réalisation Joysun Printing n°X` / `Joysun Printing work #X`). Fournir des légendes spécifiques si souhaité.
 # Génération et publication du site bilingue
 

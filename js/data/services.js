@@ -7,7 +7,7 @@ window.SERVICES_DATA = [
   {
     id: "A",
     mainImage: "./images/machines/a3-ricoh-printer.webp",
-    thumbs: ["./images/machines/a4-ricoh-printer.svg"],
+    thumbs: ["./images/machines/a4-ricoh-printer.webp"],
     icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>`,
     title: {
       fr: "Impression de documents",
@@ -316,7 +316,7 @@ window.SERVICES_DATA = [
   },
   {
     id: "I",
-    mainImage: "./images/machines/stamp-making-machine.svg",
+    mainImage: "./images/machines/stamp-making-machine.webp",
     thumbs: [],
     icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v8M8 6h8M6 10h12v4a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4v-4z"></path><rect x="4" y="18" width="16" height="4" rx="1"></rect></svg>`,
     title: {

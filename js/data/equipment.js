@@ -136,7 +136,7 @@ window.EQUIPMENT_DATA = [
       en: "Stamp-making machine"
     },
     quantity: 1,
-    image: "./images/machines/stamp-making-machine.svg",
+    image: "./images/machines/stamp-making-machine.webp",
     family: {
       fr: "Tampons & marquage",
       en: "Stamps & marking"
@@ -261,7 +261,7 @@ window.EQUIPMENT_DATA = [
       en: "A4 Ricoh printer"
     },
     quantity: 1,
-    image: "./images/machines/a4-ricoh-printer.svg",
+    image: "./images/machines/a4-ricoh-printer.webp",
     family: {
       fr: "Impression numérique documentaire",
       en: "Digital document printing"

@@ -123,7 +123,7 @@
     return `
       <article class="card service-catalog-card reveal" id="service-card-${service.id}" style="transition-delay: ${Math.min(index * 45, 220)}ms;">
         <div class="service-visual-media">
-          <img src="${service.mainImage}" alt="${title}" loading="lazy" width="480" height="300" onerror="this.onerror=null; this.src='./images/machines/stamp-making-machine.svg';">
+          <img src="${service.mainImage}" alt="${title}" loading="lazy" width="480" height="300" onerror="this.onerror=null; this.src='./images/machines/stamp-making-machine.webp';">
           ${thumbsHTML}
         </div>
 
@@ -207,7 +207,7 @@
       return `
         <article class="card equipment-card-compact reveal" style="transition-delay: ${idx * 45}ms;">
           <div class="card-media">
-            <img src="${item.image}" alt="${name}" loading="lazy" width="300" height="225" onerror="this.onerror=null; this.src='./images/machines/stamp-making-machine.svg';">
+            <img src="${item.image}" alt="${name}" loading="lazy" width="300" height="225" onerror="this.onerror=null; this.src='./images/machines/stamp-making-machine.webp';">
           </div>
           <div class="card-body" style="padding: 1rem;">
             <div class="equipment-meta-row">
@@ -260,7 +260,7 @@
               return `
                 <article class="card equipment-catalog-card reveal" id="equipment-${item.id}" style="transition-delay: ${Math.min(idx * 45, 180)}ms;">
                   <div class="card-media">
-                    <img src="${item.image}" alt="${name}" loading="lazy" width="400" height="300" onerror="this.onerror=null; this.src='./images/machines/stamp-making-machine.svg';">
+                    <img src="${item.image}" alt="${name}" loading="lazy" width="400" height="300" onerror="this.onerror=null; this.src='./images/machines/stamp-making-machine.webp';">
                   </div>
                   <div class="card-body">
                     <div class="equipment-meta-row">
