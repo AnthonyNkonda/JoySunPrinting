@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/png" sizes="32x32" href="./images/brand/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="./images/brand/icon-192.png">
@@ -11,8 +11,8 @@
   <meta name="description" content="Coordonnées, horaires d'ouverture et localisation de l'atelier Joysun Printing à Yaoundé, Cameroun." data-i18n-meta="meta.contactDescription">
   
   <!-- Balises Open Graph / Réseaux sociaux -->
-  <meta property="og:title" content="Contact & Localisation à Yaoundé — Joysun Printing">
-  <meta property="og:description" content="Coordonnées, horaires d'ouverture et localisation de l'atelier Joysun Printing à Yaoundé.">
+  <meta property="og:title" content="Contact & Localisation à Yaoundé — Joysun Printing" data-i18n-meta="meta.contactTitle">
+  <meta property="og:description" content="Coordonnées et localisation de l'atelier Joysun Printing à Rond-Point Express, Yaoundé, Cameroun." data-i18n-meta="meta.contactDescription">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://joysun.cm/contact.html">
   <meta property="og:site_name" content="Joysun Printing">
@@ -80,7 +80,7 @@
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
         </div>
 
-        <a href="devis.html" class="btn btn-sm header-quote-cta"><span class="header-quote-label-full" data-i18n="nav.quoteBtn">Devis rapide</span><span class="header-quote-label-short" data-i18n="nav.quoteShort">Devis</span></a>
+        <a href="devis.html" class="btn btn-sm header-quote-cta"><span class="header-quote-label" data-i18n="nav.quoteBtn" data-i18n-short="nav.quoteShort">Devis rapide</span></a>
 
         <button type="button" class="mobile-nav-toggle" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Ouvrir le menu de navigation" data-i18n-aria-label="nav.menuOpen">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -175,9 +175,9 @@
                 <strong style="color: var(--color-text);" data-i18n="footer.phoneLabel">Téléphone :</strong>
                 <a href="tel:+237693048881" data-config="phone-link" style="color: var(--color-primary); font-weight: 600;">+237 693 04 88 81</a>
               </p>
-              <p style="margin-bottom: 0;">
+              <p style="margin-bottom: 0;" data-config-secondary-phone-row>
                 <strong style="color: var(--color-text);" data-i18n="footer.phoneSecondaryLabel">Tél. secondaire :</strong>
-                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;"></span>
+                <span data-config-secondary-phone style="font-family: var(--font-family-mono); font-size: 0.875rem;"></span>
               </p>
               <p style="margin-bottom: 0;">
                 <strong style="color: var(--color-text);" data-i18n="footer.emailLabel">Email :</strong>
@@ -210,15 +210,11 @@
             <div style="font-size: 0.9375rem; color: var(--color-text-muted); display: flex; flex-direction: column; gap: 0.5rem;">
               <p style="margin-bottom: 0;">
                 <strong style="color: var(--color-text);" data-i18n="footer.weekdaysLabel">Lundi - Samedi :</strong>
-                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;"></span>
-              </p>
-              <p style="margin-bottom: 0;">
-                <strong style="color: var(--color-text);" data-i18n="footer.saturdayLabel">Samedi :</strong>
-                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;"></span>
+                <span data-config-hours="open" style="font-family: var(--font-family-mono); font-size: 0.875rem;">8 h 00 - 18 h 00</span>
               </p>
               <p style="margin-bottom: 0;">
                 <strong style="color: var(--color-text);" data-i18n="footer.sundayLabel">Dimanche :</strong>
-                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;"></span>
+                <span data-config-hours="closed" style="font-family: var(--font-family-mono); font-size: 0.875rem;">Fermé</span>
               </p>
             </div>
           </article>
@@ -241,15 +237,15 @@
             <div style="font-size: 0.9375rem; color: var(--color-text-muted); display: flex; flex-direction: column; gap: 0.5rem;">
               <p style="margin-bottom: 0;">
                 <strong style="color: var(--color-text);">Facebook :</strong>
-                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;"></span>
+                <span data-config-social="facebook" style="font-family: var(--font-family-mono); font-size: 0.875rem;">JoySun Printing</span>
               </p>
               <p style="margin-bottom: 0;">
                 <strong style="color: var(--color-text);">Instagram :</strong>
-                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;"></span>
+                <span data-config-social="instagram" style="font-family: var(--font-family-mono); font-size: 0.875rem;">JoySun Printing</span>
               </p>
               <p style="margin-bottom: 0;">
                 <strong style="color: var(--color-text);">TikTok :</strong>
-                <span style="font-family: var(--font-family-mono); font-size: 0.875rem;"></span>
+                <span data-config-social="tiktok" style="font-family: var(--font-family-mono); font-size: 0.875rem;">JoySun Printing</span>
               </p>
             </div>
           </article>
@@ -281,11 +277,11 @@
         <div class="footer-col">
           <h3 data-i18n="footer.navTitle">Navigation</h3>
           <ul class="footer-links">
-            <li><a href="faq.html" data-i18n="nav.faq">FAQ</a></li>
             <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
             <li><a href="services.html" data-i18n="nav.services">Services</a></li>
             <li><a href="equipements.html" data-i18n="nav.equipment">Équipements</a></li>
             <li><a href="realisations.html" data-i18n="nav.work">Réalisations</a></li>
+            <li><a href="faq.html" data-i18n="nav.faq">FAQ</a></li>
             <li><a href="devis.html" data-i18n="nav.quote">Demander un devis</a></li>
             <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
           </ul>
@@ -319,15 +315,11 @@
           <h3 data-i18n="footer.hoursTitle">Horaires d'ouverture</h3>
           <p style="font-size: 0.875rem; margin-bottom: 0.5rem;">
             <strong data-i18n="footer.weekdaysLabel">Lundi - Samedi :</strong><br>
-            <span>8 h 00 - 18 h 00</span>
-          </p>
-          <p style="font-size: 0.875rem; margin-bottom: 0.5rem;">
-            <strong data-i18n="footer.saturdayLabel">Samedi :</strong><br>
-            <span>8 h 00 - 18 h 00</span>
+            <span data-config-hours="open">8 h 00 - 18 h 00</span>
           </p>
           <p style="font-size: 0.875rem; margin-bottom: 0;">
             <strong data-i18n="footer.sundayLabel">Dimanche :</strong><br>
-            <span data-i18n="footer.sundayClosed">Fermé</span>
+            <span data-config-hours="closed" data-i18n="footer.sundayClosed">Fermé</span>
           </p>
         </div>
       </div>

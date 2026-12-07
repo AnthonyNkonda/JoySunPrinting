@@ -35,6 +35,8 @@ La palette part de l'ADN de Joysun Printing (rouge énergique, blanc cassé, noi
 | `--color-bg` | `#FAF8F5` | Blanc cassé chaud : arrière-plan général du site, doux pour les yeux en plein soleil. | — |
 | `--color-surface` | `#FFFFFF` | Blanc pur : cartes, volets, conteneurs de formulaire, popovers. | — |
 | `--color-surface-alt` | `#F4EFEA` | Blanc cassé secondaire : sections alternées, en-têtes de tableaux. | — |
+| `--dot-grid-color` | `#D6CFC4` | Gris chaud dérivé par assombrissement d'environ 10 % de `--color-border` (`#E4DFD7`), pour les points statiques de l'accueil. | Texte `--color-text-muted` ≥ 5,0:1 |
+| `--dot-grid-active` | `color-mix(in srgb, var(--color-primary) 25%, transparent)` | Rouge Joysun actif, alpha maximale 0,25 à déplacement maximal (réduite après mesure de contraste). | Texte `--color-text-muted` ≥ 4,8:1 sur le fond composé |
 | `--color-text` | `#18181B` | Noir profond (Zinc 900) : typographie de lecture courante, titres, contrastes forts. | 14.8:1 vs Blanc cassé / 16.1:1 vs Blanc pur |
 | `--color-text-muted` | `#52525B` | Gris neutre moyen (Zinc 600) : métadonnées, sous-titres, textes secondaires. | 5.8:1 vs Blanc cassé (WCAG AA conforme > 4.5:1) |
 | `--color-border` | `#E4DFD7` | Bordure subtile et nette pour structurer les cartes et entrées de saisie. | 3.2:1 vs Fond (suffisant pour délimitation UI) |
@@ -220,6 +222,12 @@ Pas d'ombres floues envahissantes : ombres nettes assurant le contraste sur le f
 - **Repli obligatoire (statique, zéro mouvement continu) :**
   - Activé automatiquement si `prefers-reduced-motion: reduce`, `navigator.hardwareConcurrency <= 4`, `navigator.deviceMemory <= 2`, `navigator.connection?.saveData`, `effectiveType === '2g'`, ou JS désactivé.
   - Conserve le mur en mosaïque statique; sans JavaScript, les miniatures pré-rendues et le titre restent visibles.
+
+### 7.2.1 Grille de points de l'accueil — exception décorative validée client
+- Effet limité au fond du `body` de `index.html`; le fond racine reste `--color-bg`. Seule la section de services dont le fond calculé était exactement `--color-bg` est transparente. Les cartes et toutes les surfaces blanches, sombres ou rouges gardent leurs couleurs.
+- Le pointeur de souris repousse les points dans un rayon de 140 px; la simulation semi-implicite utilise `m = 1`, `k = 140`, `c = 14` (taux d'amortissement ≈ 0,59), `dt <= 1/30 s`, une force équivalente à une poussée cible de 26 px et un retour sous le seuil 0,05 px.
+- L'alpha actif est limité à 0,25 (au lieu de 0,35) : à 0,35, le gris courant tombe à environ 4,02:1 sur le mélange le plus défavorable; à 0,25, il reste à environ 4,81:1. Le point statique donne environ 5,00:1 pour ce gris.
+- Garde-fous : repli CSS statique sans JavaScript, avec mouvement réduit, pointeur grossier ou appareil peu puissant; aucun mouvement pour clavier/tactile; boucle arrêtée au repos, suspendue onglet masqué; DPR plafonné à 2; animation sur le seul canvas décoratif `aria-hidden`; motif et canvas absents à l'impression et en forced-colors. Ne jamais rendre transparents les autres fonds pour révéler la grille.
 
 ### 7.3 Galerie & Lightbox Accessible
 - **Grille :** `2` colonnes sur mobile (`>= 320px`), `3` sur tablette, `4` sur desktop, ratio fixe réservé (`width` / `height` déclarés, zéro CLS).

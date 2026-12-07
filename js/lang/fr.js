@@ -49,7 +49,7 @@ window.I18N_FR = {
     ctaServices: "Voir nos catégories de services"
   },
   atouts: {
-    equipments: "Une multitude d'équipements",
+    equipments: "Équipements de l'atelier",
     equipmentsDesc: "Du document au textile, du grand format à la broderie",
     quote: "Devis via WhatsApp",
     quoteDesc: "Transmission directe de vos critères",
@@ -65,7 +65,7 @@ window.I18N_FR = {
     moreDetails: "Détails et équipements"
   },
   services_page: {
-    badge: "Catalogue des services",
+    badge: "Services",
     title: "Nos catégories de services",
     subtitle: "Chaque prestation est réalisée selon les spécifications de nos équipements et des supports disponibles.",
     quoteBtn: "Demander un devis",
@@ -75,7 +75,7 @@ window.I18N_FR = {
     faqLink: "Une question ? Consultez la FAQ"
   },
   equipment_preview: {
-    badge: "Inventaire matériel",
+    badge: "Équipements",
     title: "Découvrez nos divers équipements",
     subtitle: "Du document au textile, du grand format à la broderie",
     seeAll: "Découvrir nos équipements",
@@ -231,7 +231,7 @@ window.I18N_FR = {
     urgencyStandard: "Standard",
     urgencyUrgent: "Urgent",
     deliveryPref: "Retrait ou livraison",
-    deliveryPickup: "Retrait à l'atelier (Yaoundé)",
+    deliveryPickup: "Retrait ou livraison selon modalités à convenir",
     deliveryShipping: "Selon modalités à convenir",
     instructions: "Instructions complémentaires",
     instructionsPlaceholder: "Précisions utiles sur votre demande ou votre fichier...",
@@ -267,6 +267,32 @@ window.I18N_FR = {
     galleryTitle: "Travaux réalisés",
     gallerySubtitle: "Sélectionnez une image pour l'agrandir.",
     altPrefix: "Réalisation Joysun Printing n°",
+    altDescriptions: {
+      "1": "Bannière enroulable imprimée pour une entreprise d'ingénierie",
+      "2": "Mug imprimé avec un motif d'anniversaire",
+      "3": "Mug personnalisé avec un portrait et un décor floral",
+      "4": "Deux gourdes personnalisées avec des prénoms",
+      "5": "Menu imprimé illustré avec des plats et boissons",
+      "6": "Bannière enroulable imprimée pour un orphelinat",
+      "7": "Casquette noire avec lettrage brodé doré",
+      "8": "Impression de visuels adhésifs grand format en sortie de machine",
+      "9": "Mug imprimé aux couleurs d'un espace de coworking",
+      "10": "Mug blanc personnalisé avec un prénom sur un motif circulaire",
+      "11": "Ensemble de mugs personnalisés présentés côte à côte",
+      "12": "Gourde blanche personnalisée avec un écusson de football",
+      "13": "Carnet brun personnalisé avec un nom doré",
+      "16": "Trophée transparent gravé avec un texte de reconnaissance",
+      "17": "Bannière enroulable imprimée pour le projet ReWrite",
+      "18": "Plaque transparente personnalisée avec le texte Creekwood Sunset",
+      "19": "Livret relié pour Neat Smart Solutions",
+      "20": "Affiche d'anniversaire imprimée avec le portrait d'une personne",
+      "21": "Cartes professionnelles imprimées avec un motif de logo circulaire",
+      "22": "Dépliants imprimés pour une convention étudiante",
+      "23": "Deux gourdes personnalisées avec des portraits et des motifs sportifs",
+      "24": "Sac en papier imprimé avec un logo et un code QR",
+      "25": "Carte de membre jaune et verte avec un portrait",
+      "26": "Carte de visite blanche imprimée avec un logo bleu"
+    },
     openAria: "Agrandir la réalisation n°",
     showMore: "Voir plus",
     lightboxClose: "Fermer",

@@ -61,7 +61,7 @@
     const encodedMsg = encodeURIComponent(defaultMsg);
     const targetUrl = waNumber ? `https://wa.me/${waNumber}?text=${encodedMsg}` : `https://wa.me/?text=${encodedMsg}`;
 
-    document.querySelectorAll(".whatsapp-float, a.btn-whatsapp").forEach(btn => {
+    document.querySelectorAll(".whatsapp-float, a.btn-whatsapp, [data-config-whatsapp]").forEach(btn => {
       btn.href = targetUrl;
     });
   }
@@ -79,15 +79,44 @@
     const lang = window.I18N ? window.I18N.getCurrentLanguage() : "fr";
     document.querySelectorAll("[data-config=\'email\']").forEach(el => { el.textContent = cfg.email; el.href = `mailto:${cfg.email}`; });
     document.querySelectorAll("[data-config-hours]").forEach(el => {
-      const hours = cfg.openingHours.find(item => item.closed === (el.dataset.configHours === "closed"));
+      const isClosed = el.dataset.configHours === "closed";
+      const hours = cfg.openingHours.find(item => Boolean(item.closed) === isClosed);
       const value = hours && (hours[lang] || hours.fr);
-      el.textContent = value ? (el.dataset.configHours === "open" ? value.split(": ").slice(1).join(": ") : (lang === "en" ? "Closed" : "Fermé")) : "";
+      el.textContent = value ? value.replace(/^[^:]+:\s*/, "") : "";
+    });
+    document.querySelectorAll("[data-config-opening-hours]").forEach(el => {
+      const hours = cfg.openingHours.find(item => !item.closed);
+      if (hours) el.textContent = hours[lang] || hours.fr;
     });
     document.querySelectorAll("[data-config-social]").forEach(el => {
-      const profile = cfg.socials[el.dataset.configSocial];
+      const profile = cfg.socials && cfg.socials[el.dataset.configSocial];
       if (!profile) return;
+      if (profile.url && el.tagName !== "A") {
+        const link = document.createElement("a");
+        link.dataset.configSocial = el.dataset.configSocial;
+        el.replaceWith(link);
+        el = link;
+      } else if (!profile.url && el.tagName === "A") {
+        const label = document.createElement("span");
+        label.dataset.configSocial = el.dataset.configSocial;
+        el.replaceWith(label);
+        el = label;
+      }
       el.textContent = profile.label;
-      if (profile.url) { el.href = profile.url; el.target = "_blank"; el.rel = "noopener"; }
+      if (profile.url) { el.href = profile.url; el.target = "_blank"; el.rel = "noopener noreferrer"; }
+    });
+
+    document.querySelectorAll("[data-config-secondary-phone]").forEach(el => {
+      const value = cfg.phoneSecondary && !cfg.phoneSecondary.includes("[À RENSEIGNER]")
+        ? cfg.phoneSecondary.trim() : "";
+      const row = el.closest("[data-config-secondary-phone-row]") || el.parentElement;
+      if (!value) {
+        if (row) row.hidden = true;
+        return;
+      }
+      if (row) row.hidden = false;
+      el.textContent = value;
+      if (el.tagName === "A") el.href = `tel:${value.replace(/[^0-9+]/g, "")}`;
     });
 
     document.querySelectorAll("[data-config='phone-link']").forEach(el => {
@@ -385,6 +414,7 @@
     initServicesMarquee();
 
     window.addEventListener("languageChanged", function() {
+      hydrateConfigFields();
       updateFloatingWhatsApp();
       renderFeaturedServices();
       renderFeaturedEquipment();

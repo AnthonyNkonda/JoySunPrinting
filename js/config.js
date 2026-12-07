@@ -5,6 +5,7 @@
  */
 window.APP_CONFIG = {
   brandName: "Joysun Printing",
+  dotGrid: { enabled: true },
   // Numéro WhatsApp de destination pour les devis et discussions (source: joysun.cm)
   whatsappNumber: "237693048881",
 

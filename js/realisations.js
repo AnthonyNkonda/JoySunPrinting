@@ -282,7 +282,9 @@
     const slice = data.slice(0, visibleCount);
 
     galleryGrid.innerHTML = slice.map((item, idx) => {
-      const altText = `${labels.altPrefix}${item.id}`;
+      const altText = labels.altDescriptions && labels.altDescriptions[item.id]
+        ? labels.altDescriptions[item.id]
+        : `${labels.altPrefix}${item.id}`;
       const ariaText = `${labels.openAria}${item.id}`;
       const ratio = item.width / Math.max(1, item.height);
       const shape = ratio > 1.2 ? "is-wide" : ratio < .82 ? "is-tall" : "is-square";
@@ -328,7 +330,9 @@
     const labels = getLabels();
 
     lbImg.src = item.medium || item.original;
-    lbImg.alt = `${labels.altPrefix}${item.id}`;
+    lbImg.alt = labels.altDescriptions && labels.altDescriptions[item.id]
+      ? labels.altDescriptions[item.id]
+      : `${labels.altPrefix}${item.id}`;
     lbImg.style.aspectRatio = `${item.width} / ${item.height}`;
     lbCounter.textContent = "";
     const nextItem = data[(currentLightboxIndex + 1) % data.length];

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/png" sizes="32x32" href="./images/brand/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="./images/brand/icon-192.png">
@@ -11,8 +11,8 @@
   <meta name="description" content="Services d’impression et de marquage à Yaoundé : documents, bannières, stickers, textile DTF, objets UV DTF, sublimation, lamination, badges, tampons et broderie." data-i18n-meta="meta.servicesDescription">
   
   <!-- Balises Open Graph / Réseaux sociaux -->
-  <meta property="og:title" content="Nos Services d'Impression & Personnalisation — Joysun Printing">
-  <meta property="og:description" content="Services d’impression et de marquage à Yaoundé.">
+  <meta property="og:title" content="Nos Services d'Impression & Personnalisation — Joysun Printing" data-i18n-meta="meta.servicesTitle">
+  <meta property="og:description" content="Services d'impression et de marquage à Yaoundé : documents, bannières, autocollants, textile DTF, UV DTF, sublimation, plastification, badges, tampons et broderie." data-i18n-meta="meta.servicesDescription">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://joysun.cm/services.html">
   <meta property="og:site_name" content="Joysun Printing">
@@ -49,8 +49,9 @@
   <link rel="stylesheet" href="./css/base.css">
   <link rel="stylesheet" href="./css/components.css">
   <link rel="stylesheet" href="./css/pages.css">
+  <script src="./js/dot-grid.js" defer></script>
 </head>
-<body>
+<body class="services-page" data-dot-grid>
 
   <!-- Lien d'évitement accessible au clavier -->
   <a href="#main-content" class="skip-link" data-i18n="nav.skipLink">Aller au contenu principal</a>
@@ -70,8 +71,8 @@
         <a href="services.html" class="nav-link active" data-i18n="nav.services" aria-current="page">Services</a>
         <a href="equipements.html" class="nav-link" data-i18n="nav.equipment">Équipements</a>
         <a href="realisations.html" class="nav-link" data-i18n="nav.work">Réalisations</a>
-        <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
         <a href="faq.html" class="nav-link" data-i18n="nav.faq">FAQ</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
       </nav>
 
       <div class="header-actions">
@@ -80,7 +81,7 @@
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
         </div>
 
-        <a href="devis.html" class="btn btn-sm header-quote-cta"><span class="header-quote-label-full" data-i18n="nav.quoteBtn">Devis rapide</span><span class="header-quote-label-short" data-i18n="nav.quoteShort">Devis</span></a>
+        <a href="devis.html" class="btn btn-sm header-quote-cta"><span class="header-quote-label" data-i18n="nav.quoteBtn" data-i18n-short="nav.quoteShort">Devis rapide</span></a>
 
         <button type="button" class="mobile-nav-toggle" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Ouvrir le menu de navigation" data-i18n-aria-label="nav.menuOpen">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -97,8 +98,8 @@
       <a href="services.html" class="nav-link active" data-i18n="nav.services" aria-current="page">Services</a>
       <a href="equipements.html" class="nav-link" data-i18n="nav.equipment">Équipements</a>
       <a href="realisations.html" class="nav-link" data-i18n="nav.work">Réalisations</a>
-      <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
       <a href="faq.html" class="nav-link" data-i18n="nav.faq">FAQ</a>
+      <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
       <div class="mobile-drawer-footer">
         <a href="devis.html" class="btn btn-full drawer-quote-cta" data-i18n="nav.quote">Demander un devis</a>
         <div class="lang-selector" role="group" aria-label="Sélecteur de langue" data-i18n-aria-label="nav.langToggle">
@@ -119,7 +120,7 @@
         <div class="section-header">
           <span class="section-eyebrow" data-i18n="eyebrows.services">Services</span>
           <div class="section-badge">
-            <span class="badge badge-primary" data-i18n="services_page.badge">Catalogue exhaustif</span>
+            <span class="badge badge-primary" data-i18n="services_page.badge">Services</span>
           </div>
           <h1 class="section-title" data-i18n="services_page.title">Nos catégories de services</h1>
           <p class="section-subtitle" data-i18n="services_page.subtitle">
@@ -179,8 +180,8 @@
             <li><a href="services.html" data-i18n="nav.services">Services</a></li>
             <li><a href="equipements.html" data-i18n="nav.equipment">Équipements</a></li>
             <li><a href="realisations.html" data-i18n="nav.work">Réalisations</a></li>
-            <li><a href="devis.html" data-i18n="nav.quote">Demander un devis</a></li>
             <li><a href="faq.html" data-i18n="nav.faq">FAQ</a></li>
+            <li><a href="devis.html" data-i18n="nav.quote">Demander un devis</a></li>
             <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
           </ul>
         </div>
@@ -213,11 +214,7 @@
           <h3 data-i18n="footer.hoursTitle">Horaires d'ouverture</h3>
           <p style="font-size: 0.875rem; margin-bottom: 0.5rem;">
             <strong data-i18n="footer.weekdaysLabel">Lundi - Samedi :</strong><br>
-            <span>8 h 00 - 18 h 00</span>
-          </p>
-          <p style="font-size: 0.875rem; margin-bottom: 0.5rem;">
-            <strong data-i18n="footer.saturdayLabel">Samedi :</strong><br>
-            <span>8 h 00 - 18 h 00</span>
+            <span data-config-hours="open">8 h 00 - 18 h 00</span>
           </p>
           <p style="font-size: 0.875rem; margin-bottom: 0;">
             <strong data-i18n="footer.sundayLabel">Dimanche :</strong><br>

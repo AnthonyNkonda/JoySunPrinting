@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/png" sizes="32x32" href="./images/brand/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="./images/brand/icon-192.png">
@@ -12,8 +12,8 @@
   <meta name="description" content="Imprimerie à Yaoundé : impression documentaire, grand format, marquage textile DTF, broderie, stickers et objets publicitaires." data-i18n-meta="meta.homeDescription">
   
   <!-- Balises Open Graph / Réseaux sociaux -->
-  <meta property="og:title" content="Joysun Printing — Imprimerie, Grand Format & Personnalisation à Yaoundé">
-  <meta property="og:description" content="Imprimerie à Yaoundé : impression documentaire, grand format, marquage textile DTF, broderie, stickers et objets publicitaires.">
+  <meta property="og:title" content="Joysun Printing — Imprimerie, Grand Format & Personnalisation à Yaoundé" data-i18n-meta="meta.siteTitle">
+  <meta property="og:description" content="Imprimerie à Yaoundé : impression documentaire, grand format, marquage textile DTF, broderie, stickers et objets publicitaires." data-i18n-meta="meta.homeDescription">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://joysun.cm/index.html">
   <meta property="og:site_name" content="Joysun Printing">
@@ -50,8 +50,9 @@
   <link rel="stylesheet" href="./css/base.css">
   <link rel="stylesheet" href="./css/components.css">
   <link rel="stylesheet" href="./css/pages.css">
+  <script src="./js/dot-grid.js" defer></script>
 </head>
-<body>
+<body data-dot-grid>
 
   <!-- Lien d'évitement accessible au clavier -->
   <a href="#main-content" class="skip-link" data-i18n="nav.skipLink">Aller au contenu principal</a>
@@ -73,8 +74,8 @@
         <a href="services.html" class="nav-link" data-i18n="nav.services">Services</a>
         <a href="equipements.html" class="nav-link" data-i18n="nav.equipment">Équipements</a>
         <a href="realisations.html" class="nav-link" data-i18n="nav.work">Réalisations</a>
-        <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
         <a href="faq.html" class="nav-link" data-i18n="nav.faq">FAQ</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
       </nav>
 
       <!-- Actions de l'en-tête (Sélecteur de langue & Bouton Devis) -->
@@ -86,7 +87,7 @@
         </div>
 
         <!-- CTA Devis rapide -->
-        <a href="devis.html" class="btn btn-sm header-quote-cta"><span class="header-quote-label-full" data-i18n="nav.quoteBtn">Devis rapide</span><span class="header-quote-label-short" data-i18n="nav.quoteShort">Devis</span></a>
+        <a href="devis.html" class="btn btn-sm header-quote-cta"><span class="header-quote-label" data-i18n="nav.quoteBtn" data-i18n-short="nav.quoteShort">Devis rapide</span></a>
 
         <!-- Bouton Menu Mobile (Hamburger) -->
         <button type="button" class="mobile-nav-toggle" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Ouvrir le menu de navigation" data-i18n-aria-label="nav.menuOpen">
@@ -105,8 +106,8 @@
       <a href="services.html" class="nav-link" data-i18n="nav.services">Services</a>
       <a href="equipements.html" class="nav-link" data-i18n="nav.equipment">Équipements</a>
       <a href="realisations.html" class="nav-link" data-i18n="nav.work">Réalisations</a>
-      <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
       <a href="faq.html" class="nav-link" data-i18n="nav.faq">FAQ</a>
+      <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
       <div class="mobile-drawer-footer">
         <a href="devis.html" class="btn btn-full drawer-quote-cta" data-i18n="nav.quote">Demander un devis</a>
         <div class="lang-selector" role="group" aria-label="Sélecteur de langue" data-i18n-aria-label="nav.langToggle">
@@ -166,8 +167,8 @@
               </svg>
             </div>
             <div>
-              <h2 class="atout-title" data-i18n="atouts.equipments">Une multitude d’équipements</h2>
-              <p class="atout-desc" data-i18n="atouts.equipmentsDesc">Inventaire des capacités d'atelier</p>
+              <h2 class="atout-title" data-i18n="atouts.equipments">Équipements de l'atelier</h2>
+              <p class="atout-desc" data-i18n="atouts.equipmentsDesc">Du document au textile, du grand format à la broderie</p>
             </div>
           </div>
 
@@ -194,7 +195,7 @@
             </div>
             <div>
               <h2 class="atout-title" data-i18n="atouts.location">Atelier basé à Yaoundé</h2>
-              <p class="atout-desc" data-i18n="atouts.locationDesc">Retrait à l'atelier ou selon modalités à convenir</p>
+              <p class="atout-desc" data-i18n="atouts.locationDesc">Retrait ou livraison selon modalités à convenir</p>
             </div>
           </div>
         </div>
@@ -248,10 +249,10 @@
       <div class="container">
         <div class="section-header">
           <div class="section-badge">
-            <span class="badge badge-neutral" data-i18n="equipment_preview.badge">Inventaire technique</span>
+            <span class="badge badge-neutral" data-i18n="equipment_preview.badge">Équipements</span>
           </div>
           <span class="section-eyebrow" data-i18n="eyebrows.equipment">Équipements</span>
-          <h2 id="featured-equipment-title" class="section-title" data-i18n="equipment_preview.title">Aperçu des équipements de l'atelier</h2>
+          <h2 id="featured-equipment-title" class="section-title" data-i18n="equipment_preview.title">Découvrez nos divers équipements</h2>
           <p class="section-subtitle" data-i18n="equipment_preview.subtitle">
             Du document au textile, du grand format à la broderie.
           </p>
@@ -347,8 +348,8 @@
             <li><a href="services.html" data-i18n="nav.services">Services</a></li>
             <li><a href="equipements.html" data-i18n="nav.equipment">Équipements</a></li>
             <li><a href="realisations.html" data-i18n="nav.work">Réalisations</a></li>
-            <li><a href="devis.html" data-i18n="nav.quote">Demander un devis</a></li>
             <li><a href="faq.html" data-i18n="nav.faq">FAQ</a></li>
+            <li><a href="devis.html" data-i18n="nav.quote">Demander un devis</a></li>
             <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
           </ul>
         </div>
@@ -383,11 +384,7 @@
           <h3 data-i18n="footer.hoursTitle">Horaires d'ouverture</h3>
           <p style="font-size: 0.875rem; margin-bottom: 0.5rem;">
             <strong data-i18n="footer.weekdaysLabel">Lundi - Samedi :</strong><br>
-            <span>8 h 00 - 18 h 00</span>
-          </p>
-          <p style="font-size: 0.875rem; margin-bottom: 0.5rem;">
-            <strong data-i18n="footer.saturdayLabel">Samedi :</strong><br>
-            <span>8 h 00 - 18 h 00</span>
+            <span data-config-hours="open">8 h 00 - 18 h 00</span>
           </p>
           <p style="font-size: 0.875rem; margin-bottom: 0;">
             <strong data-i18n="footer.sundayLabel">Dimanche :</strong><br>

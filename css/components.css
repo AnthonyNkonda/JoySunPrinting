@@ -162,7 +162,7 @@
   text-underline-offset: 0.25em;
 }
 
-.header-quote-label-short { display: none; }
+.header-quote-label::after { content: none; }
 
 .lang-selector {
   display: inline-flex;
@@ -279,8 +279,11 @@
     padding-inline: var(--space-2);
     font-size: var(--font-size-sm);
   }
-  .header-quote-label-full { display: none; }
-  .header-quote-label-short { display: inline; }
+  .header-quote-label { font-size: 0; }
+  .header-quote-label::after {
+    content: var(--i18n-short-label);
+    font-size: var(--font-size-sm);
+  }
 
   .mobile-drawer {
     height: calc(100vh - var(--header-height));

@@ -67,6 +67,21 @@
       }
     });
 
+    document.querySelectorAll("[data-i18n-short]").forEach(el => {
+      const translation = t(el.getAttribute("data-i18n-short"));
+      if (translation) el.style.setProperty("--i18n-short-label", JSON.stringify(translation));
+    });
+
+    document.querySelectorAll("[data-i18n-meta]").forEach(el => {
+      const translation = t(el.getAttribute("data-i18n-meta"));
+      if (translation) el.setAttribute("content", translation);
+    });
+
+    document.querySelectorAll("[data-i18n-alt]").forEach(el => {
+      const translation = t(el.getAttribute("data-i18n-alt"));
+      if (translation) el.setAttribute("alt", translation);
+    });
+
     // Éléments data-i18n-placeholder
     const placeholders = document.querySelectorAll("[data-i18n-placeholder]");
     placeholders.forEach(el => {

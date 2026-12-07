@@ -202,7 +202,7 @@
     let colorText = color === "quadri" ? (lang === "en" ? "Full Colour (CMYK)" : "Couleur (Quadri)") : (lang === "en" ? "Black and White" : "Noir & Blanc");
     let sidesText = sides === "double" ? (lang === "en" ? "Double-sided" : "Recto-verso") : (lang === "en" ? "Single-sided" : "Recto seul");
     let urgencyText = urgency === "urgent" ? (lang === "en" ? "Urgent turnaround" : "Urgent") : (lang === "en" ? "Standard turnaround" : "Standard");
-    let deliveryText = delivery === "shipping" ? (lang === "en" ? "Terms to be agreed" : "Selon modalités à convenir") : (lang === "en" ? "Workshop collection (Yaoundé)" : "Retrait à l'atelier (Yaoundé)");
+    let deliveryText = delivery === "shipping" ? (lang === "en" ? "Terms to be agreed" : "Selon modalités à convenir") : (lang === "en" ? "Collection or delivery, terms to be agreed" : "Retrait ou livraison selon modalités à convenir");
 
     const lines = [];
     if (lang === "en") {
