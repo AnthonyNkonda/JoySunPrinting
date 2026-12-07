@@ -6,6 +6,7 @@ Joysun Printing is a printing and customisation workshop at Rond-Point Express, 
 - [Home](https://joysun.cm/index.html): Workshop overview and featured services.
 - [Services](https://joysun.cm/services.html): Printing and customisation service categories.
 - [Equipment](https://joysun.cm/equipements.html): Listed workshop equipment.
+- [FAQ](https://joysun.cm/faq.html): Practical answers about quotes, artwork files, materials, collection and contact.
 - [Work](https://joysun.cm/realisations.html): Photographic work gallery.
 - [Quote request](https://joysun.cm/devis.html): Form to prepare a request for WhatsApp.
 - [Contact](https://joysun.cm/contact.html): Contact details, address and opening hours.

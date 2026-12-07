@@ -84,4 +84,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://joysun.cm/en/contact.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://joysun.cm/contact.html" />
   </url>
+  <url>
+    <loc>https://joysun.cm/faq.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joysun.cm/faq.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://joysun.cm/faq.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joysun.cm/faq.html" />
+  </url>
 </urlset>
